@@ -28,6 +28,7 @@ Using AI to learn, not to pretend I already know. One byte at a time.
 
 ### Databases — Core Concepts
 - [Storage Engines: B+ Trees vs LSM Trees](databases/core-concepts/01-storage-engines.md)
+- [Communication Protocols](databases/core-concepts/02-communication-protocols.md)
 
 ### System Design
 - [Design: KV Store](system-design/01-kv-store.md)

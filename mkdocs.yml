@@ -62,6 +62,7 @@ nav:
       - Polyglot Persistence: databases/non-relational/04-polyglot-persistence.md
     - Core Concepts:
       - "Storage Engines: B+ Trees vs LSM Trees": databases/core-concepts/01-storage-engines.md
+      - Communication Protocols: databases/core-concepts/02-communication-protocols.md
   - System Design:
     - "Design: KV Store": system-design/01-kv-store.md
     - "Design: Slack Realtime Communication": system-design/02-slack-realtime-communication.md
