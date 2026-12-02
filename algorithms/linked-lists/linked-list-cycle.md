@@ -1,7 +1,7 @@
 ---
 leetcode: https://leetcode.com/problems/linked-list-cycle/
 difficulty: Easy
-solved: 2026-12-02
+solved: 2024-07-16
 status: solved
 ---
 

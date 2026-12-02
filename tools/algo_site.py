@@ -82,10 +82,14 @@ def read_notes(path: Path) -> tuple[dict, str]:
     return meta, text.strip()
 
 
+def is_readme(p: Path) -> bool:
+    return p.name.lower() == "readme.md"
+
+
 def problems_in(folder: Path) -> list[dict]:
     items = []
     stems = sorted({p.stem for p in folder.iterdir()
-                    if p.is_file() and (p.suffix in CODE_EXT or (p.suffix == ".md" and p.name != "README.md"))})
+                    if p.is_file() and (p.suffix in CODE_EXT or (p.suffix == ".md" and not is_readme(p)))})
     for stem in stems:
         codes = [p for p in sorted(folder.glob(stem + ".*")) if p.suffix in CODE_EXT]
         meta, notes = read_notes(folder / (stem + ".md"))
@@ -117,8 +121,8 @@ def problem_block(p: dict) -> str:
 
 def section(folder: Path, depth: int) -> tuple[str, int]:
     parts, count = [], 0
-    readme = folder / "README.md"
-    if readme.exists():
+    readme = next((p for p in folder.iterdir() if p.is_file() and is_readme(p)), None)
+    if readme:
         parts.append(re.sub(r"^#+ .*\n", "", readme.read_text(encoding="utf-8"), count=1).strip() + "\n")
     probs = problems_in(folder)
     count += len(probs)
@@ -152,7 +156,7 @@ def main() -> None:
         nav.append(f'      - "{name}": algorithms/{d.name}.md')
         rows.append(f"| [{name}]({d.name}.md) | {n} |")
         for notes in d.rglob("*.md"):
-            if notes.name != "README.md":
+            if not is_readme(notes):
                 meta, _ = read_notes(notes)
                 if meta.get("solved"):
                     recent.append((meta["solved"], title(notes.stem), d.name, meta.get("status", "solved")))

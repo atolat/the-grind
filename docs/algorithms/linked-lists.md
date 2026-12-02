@@ -13,7 +13,7 @@
     --8<-- "algorithms/linked-lists/intersection-linked-lists.py"
     ```
 
-??? example "Linked List Cycle · Easy · solved 2026-12-02"
+??? example "Linked List Cycle · Easy · solved 2024-07-16"
     [Problem on LeetCode](https://leetcode.com/problems/linked-list-cycle/)
 
     Solved 2024-07-16 (inbox backfill filed 2026-12-02). First accepted attempt used a
