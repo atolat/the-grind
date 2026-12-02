@@ -22,8 +22,8 @@
 - Write Back: Write update goes to the cache and data is saved to the cache. A separate async service updates cache data to DB.
 
 **Data Structures**
-- [HashTable](../../DS/Design/HashTable.py)
-- [LRU Cache](../../DS/Design/LRU-cache.py)
+- [HashTable](https://github.com/atolat/the-grind/blob/main/algorithms/ds/design/HashTable.py)
+- [LRU Cache](https://github.com/atolat/the-grind/blob/main/algorithms/ds/design/LRU-cache.py)
 
 **Fault Tolerance**
 - Regular interval snapshots of cache that are saved to disk.

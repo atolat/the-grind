@@ -9,7 +9,7 @@
 
 #### Algorithms/Datastructures
 - Use a prefix trie for prefix search
-  - [Design](../../DS/Design/Trie.py)
+  - [Design](https://github.com/atolat/the-grind/blob/main/algorithms/ds/design/trie.py)
   - O(l) retrieval - l is length of word
   - Space Optimized
 - A naive approach is to use a trie to store all the terms.

@@ -33,6 +33,7 @@ Using AI to learn, not to pretend I already know. One byte at a time.
 ### System Design
 - [Design: KV Store](system-design/01-kv-store.md)
 - [Design: Slack Realtime Communication](system-design/02-slack-realtime-communication.md)
+- 2022 notes: API rate limiter, consistent hashing, crawler, distributed cache, TinyURL and more (see the menu)
 
 ### Task Delegation
 - [Message Queues, Brokers & Streams](task-delegation/01-message-queues-brokers-streams.md)
@@ -43,6 +44,9 @@ Using AI to learn, not to pretend I already know. One byte at a time.
 - [Condition Variables](python-deep-dive/02-condition-variables.md)
 - [Simple Message Queue](python-deep-dive/03-simple-message-queue.md)
 - [Async & Event Loops](python-deep-dive/04-async-event-loop.md)
+
+### Algorithms
+- [Overview](algorithms/index.md) -- problems by topic and pattern, with notes and recent solves
 
 ### Tools
 - [Code Playground](playground.md) -- Run Python and Go snippets in the browser

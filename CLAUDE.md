@@ -9,6 +9,9 @@ primarily for interview preparation.
 - `databases/` -- SQL locks, isolation levels, MVCC, optimistic/pessimistic locking
 - `task-delegation/` -- Message queues, brokers, streams, Kafka
 - `python-deep-dive/` -- Python language concepts learned alongside system design topics
+- `system-design/` -- design write-ups (`2022-notes/` came from algorithms-lc)
+- `algorithms/` -- coding-interview problems by topic and pattern (see "Algorithms" below)
+- `tools/algo_site.py` -- generates the Algorithms pages of the site
 
 ## Learning Approach (IMPORTANT -- read before contributing)
 
@@ -86,6 +89,33 @@ Tied to system design concepts. Primary language: Python.
 - Keep diagrams simple -- one concept per diagram, not everything in one giant chart
 - Every new topic should include at least one diagram
 
+## Algorithms
+
+Layout: `algorithms/<topic>/<pattern>/<problem-slug>.py` (Arpan's own solution; other languages
+allowed, same stem). Optional `<problem-slug>.md` beside it holds notes, starting with:
+
+```
+---
+leetcode: https://leetcode.com/problems/<slug>/
+difficulty: Easy | Medium | Hard
+solved: YYYY-MM-DD
+status: solved | revisit | stuck
+---
+```
+
+Then short sections, each only if there's something real to say: **Approach** (the key
+observation, 1-3 lines), **Complexity**, **Mistakes** (what went wrong on the way, from his
+actual attempts), **Hints used**, **Revisit** (what to re-practise). Add a Mermaid diagram when
+it clarifies the idea.
+
+- Use existing topic/pattern folders; create a new pattern folder only when none fits.
+- Only Arpan's own code goes in `.py` files. Never commit a solution he didn't write;
+  reference/pre-solved answers stay out of this repo.
+- After adding or moving problems, run `python3 tools/algo_site.py` and commit its output
+  (`docs/algorithms/`, the Algorithms block of `mkdocs.yml`). Don't edit those by hand.
+- Sources: LeetHub pushes raw submissions to the private `atolat/leethub-test` repo; Sensei
+  (Arpan's agent) files new ones here with notes.
+
 ## Documentation Site
 
 - Site: https://atolat.github.io/the-grind/
@@ -100,6 +130,7 @@ When adding new learning material (new .md files or new folders):
 3. For Python deep dive `.py` files, create a companion `.md` file with key concepts
    and a link to the `.py` source on GitHub
 4. Update `docs/index.md` with a link to the new page
+5. Algorithms pages are generated: run `tools/algo_site.py` instead of steps 1-4
 
 ## User Preferences
 - Primary language: Python
