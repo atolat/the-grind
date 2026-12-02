@@ -3,97 +3,135 @@
 
 19 problems.
 
-## Design (19)
+## Design (19) {#design}
+
+<a id="crawler"></a>
 
 ??? example "Crawler"
     ```python
     --8<-- "algorithms/ds/design/Crawler.py"
     ```
 
+<a id="doublylinkedlist"></a>
+
 ??? example "DoublyLinkedList"
     ```python
     --8<-- "algorithms/ds/design/DoublyLinkedList.py"
     ```
+
+<a id="hashset-1"></a>
 
 ??? example "HashSet 1"
     ```python
     --8<-- "algorithms/ds/design/HashSet-1.py"
     ```
 
+<a id="hashset-2"></a>
+
 ??? example "HashSet 2"
     ```python
     --8<-- "algorithms/ds/design/HashSet-2.py"
     ```
+
+<a id="hashtable"></a>
 
 ??? example "HashTable"
     ```python
     --8<-- "algorithms/ds/design/HashTable.py"
     ```
 
+<a id="lru-cache"></a>
+
 ??? example "LRU Cache"
     ```python
     --8<-- "algorithms/ds/design/LRU-cache.py"
     ```
+
+<a id="linkedlist"></a>
 
 ??? example "LinkedList"
     ```python
     --8<-- "algorithms/ds/design/LinkedList.py"
     ```
 
+<a id="logger-rate-limiter"></a>
+
 ??? example "Logger Rate Limiter"
     ```python
     --8<-- "algorithms/ds/design/Logger-Rate-Limiter.py"
     ```
+
+<a id="max-heap"></a>
 
 ??? example "Max Heap"
     ```python
     --8<-- "algorithms/ds/design/Max-Heap.py"
     ```
 
+<a id="min-heap"></a>
+
 ??? example "Min Heap"
     ```python
     --8<-- "algorithms/ds/design/Min-Heap.py"
     ```
+
+<a id="min-stack"></a>
 
 ??? example "Min Stack"
     ```python
     --8<-- "algorithms/ds/design/Min-Stack.py"
     ```
 
+<a id="nested-list-iterator"></a>
+
 ??? example "Nested List Iterator"
     ```python
     --8<-- "algorithms/ds/design/Nested-List-Iterator.py"
     ```
+
+<a id="nestedlistiterator"></a>
 
 ??? example "NestedListIterator"
     ```python
     --8<-- "algorithms/ds/design/NestedListIterator.py"
     ```
 
+<a id="queue-using-stack"></a>
+
 ??? example "Queue Using Stack"
     ```python
     --8<-- "algorithms/ds/design/Queue-using-Stack.py"
     ```
+
+<a id="twitter"></a>
 
 ??? example "Twitter"
     ```python
     --8<-- "algorithms/ds/design/Twitter.py"
     ```
 
+<a id="typeahead-autosuggest"></a>
+
 ??? example "Typeahead Autosuggest"
     ```python
     --8<-- "algorithms/ds/design/Typeahead-Autosuggest.py"
     ```
+
+<a id="dictionary-add-search"></a>
 
 ??? example "Dictionary Add Search"
     ```python
     --8<-- "algorithms/ds/design/dictionary-add-search.py"
     ```
 
+<a id="freq-stack"></a>
+
 ??? example "Freq Stack"
     ```python
     --8<-- "algorithms/ds/design/freq-stack.py"
     ```
+
+<a id="trie"></a>
 
 ??? example "Trie"
     ```python

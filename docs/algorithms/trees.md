@@ -3,57 +3,77 @@
 
 64 problems.
 
+<a id="init"></a>
+
 ??? example " Init "
     ```python
     --8<-- "algorithms/trees/__init__.py"
     ```
+
+<a id="basic-traversals"></a>
 
 ??? example "Basic Traversals"
     ```python
     --8<-- "algorithms/trees/basic_traversals.py"
     ```
 
+<a id="bfs"></a>
+
 ??? example "BFS"
     ```python
     --8<-- "algorithms/trees/bfs.py"
     ```
+
+<a id="binary-tree-inorder-preorder"></a>
 
 ??? example "Binary Tree Inorder Preorder"
     ```python
     --8<-- "algorithms/trees/binary-tree-inorder-preorder.py"
     ```
 
+<a id="boundary-of-binary-tree"></a>
+
 ??? example "Boundary of Binary Tree"
     ```python
     --8<-- "algorithms/trees/boundary-of-binary-tree.py"
     ```
+
+<a id="dfs-template"></a>
 
 ??? example "DFS Template"
     ```python
     --8<-- "algorithms/trees/dfs-template.py"
     ```
 
+<a id="diameter-of-tree"></a>
+
 ??? example "Diameter of Tree"
     ```python
     --8<-- "algorithms/trees/diameter-of-tree.py"
     ```
+
+<a id="level-order-traversal"></a>
 
 ??? example "Level Order Traversal"
     ```python
     --8<-- "algorithms/trees/level-order-traversal.py"
     ```
 
+<a id="n-ary-bfs"></a>
+
 ??? example "N Ary BFS"
     ```python
     --8<-- "algorithms/trees/n-ary-bfs.py"
     ```
+
+<a id="tree-node"></a>
 
 ??? example "Tree Node"
     ```python
     --8<-- "algorithms/trees/tree_node.py"
     ```
 
-## BFS (21)
+## BFS (21) {#bfs}
 
 ```python
     
@@ -75,288 +95,396 @@ Are two trees the same? (Their level-orders tours should look the same)
 Clone a tree (Tour the tree and construct the second in level-order along the tour)  
 Is a tree symmetric? (Level-order tour from both endpoints should be mirror images)
 
+<a id="add-one-row-to-tree"></a>
+
 ??? example "Add One Row to Tree"
     ```python
     --8<-- "algorithms/trees/bfs/add-one-row-to-tree.py"
     ```
+
+<a id="binary-tree-level-order"></a>
 
 ??? example "Binary Tree Level Order"
     ```python
     --8<-- "algorithms/trees/bfs/binary-tree-level-order.py"
     ```
 
+<a id="binary-tree-vertical-order"></a>
+
 ??? example "Binary Tree Vertical Order"
     ```python
     --8<-- "algorithms/trees/bfs/binary-tree-vertical-order.py"
     ```
+
+<a id="bottom-left-value-tree"></a>
 
 ??? example "Bottom Left Value Tree"
     ```python
     --8<-- "algorithms/trees/bfs/bottom-left-value-tree.py"
     ```
 
+<a id="check-completeness-binary-tree"></a>
+
 ??? example "Check Completeness Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/check-completeness-binary-tree.py"
     ```
+
+<a id="clone-tree"></a>
 
 ??? example "Clone Tree"
     ```python
     --8<-- "algorithms/trees/bfs/clone-tree.py"
     ```
 
+<a id="connect-all-level-order-siblings"></a>
+
 ??? example "Connect All Level Order Siblings"
     ```python
     --8<-- "algorithms/trees/bfs/connect-all-level-order-siblings.py"
     ```
+
+<a id="cousins-binary-tree"></a>
 
 ??? example "Cousins Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/cousins-binary-tree.py"
     ```
 
+<a id="level-order-successor"></a>
+
 ??? example "Level Order Successor"
     ```python
     --8<-- "algorithms/trees/bfs/level-order-successor.py"
     ```
+
+<a id="level-order-traversal-reverse"></a>
 
 ??? example "Level Order Traversal Reverse"
     ```python
     --8<-- "algorithms/trees/bfs/level-order-traversal-reverse.py"
     ```
 
+<a id="max-level-sum-min-level"></a>
+
 ??? example "Max Level Sum Min Level"
     ```python
     --8<-- "algorithms/trees/bfs/max-level-sum-min-level.py"
     ```
+
+<a id="max-width-binary-tree"></a>
 
 ??? example "Max Width Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/max-width-binary-tree.py"
     ```
 
+<a id="min-depth-of-binary-tree"></a>
+
 ??? example "Min Depth of Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/min-depth-of-binary-tree.py"
     ```
+
+<a id="n-ary-tree-level-order"></a>
 
 ??? example "N Ary Tree Level Order"
     ```python
     --8<-- "algorithms/trees/bfs/n-ary-tree-level-order.py"
     ```
 
+<a id="populate-next-to-right"></a>
+
 ??? example "Populate Next to Right"
     ```python
     --8<-- "algorithms/trees/bfs/populate-next-to-right.py"
     ```
+
+<a id="right-view-binary-tree"></a>
 
 ??? example "Right View Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/right-view-binary-tree.py"
     ```
 
+<a id="same-tree"></a>
+
 ??? example "Same Tree"
     ```python
     --8<-- "algorithms/trees/bfs/same-tree.py"
     ```
+
+<a id="symmetric-tree"></a>
 
 ??? example "Symmetric Tree"
     ```python
     --8<-- "algorithms/trees/bfs/symmetric-tree.py"
     ```
 
+<a id="upside-down-binary-tree"></a>
+
 ??? example "Upside Down Binary Tree"
     ```python
     --8<-- "algorithms/trees/bfs/upside-down-binary-tree.py"
     ```
+
+<a id="vertical-order-ii"></a>
 
 ??? example "Vertical Order II"
     ```python
     --8<-- "algorithms/trees/bfs/vertical-order-ii.py"
     ```
 
+<a id="zig-zag-level-order"></a>
+
 ??? example "Zig Zag Level Order"
     ```python
     --8<-- "algorithms/trees/bfs/zig-zag-level-order.py"
     ```
 
-## BST (3)
+## BST (3) {#bst}
+
+<a id="array-to-bst"></a>
 
 ??? example "Array to BST"
     ```python
     --8<-- "algorithms/trees/bst/array-to-bst.py"
     ```
 
+<a id="same-bsts"></a>
+
 ??? example "Same Bsts"
     ```python
     --8<-- "algorithms/trees/bst/same-bsts.py"
     ```
+
+<a id="valid-bst"></a>
 
 ??? example "Valid BST"
     ```python
     --8<-- "algorithms/trees/bst/valid-bst.py"
     ```
 
-## DFS (20)
+## DFS (20) {#dfs}
 
-### Bottom Up (10)
+### Bottom Up (10) {#dfs-bottom-up}
 
 
+
+<a id="binary-tree-max-path-sum"></a>
 
 ??? example "Binary Tree Max Path Sum"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/binary-tree-max-path-sum.py"
     ```
 
+<a id="binary-tree-tilt"></a>
+
 ??? example "Binary Tree Tilt"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/binary-tree-tilt.py"
     ```
+
+<a id="check-balanced"></a>
 
 ??? example "Check Balanced"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/check-balanced.py"
     ```
 
+<a id="count-unival-subtrees"></a>
+
 ??? example "Count Unival Subtrees"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/count-unival-subtrees.py"
     ```
+
+<a id="diameter-of-binary-tree"></a>
 
 ??? example "Diameter of Binary Tree"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/diameter-of-binary-tree.py"
     ```
 
+<a id="height-k-ary-tree"></a>
+
 ??? example "Height K Ary Tree"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/height-k-ary-tree.py"
     ```
+
+<a id="largest-bst-subtree"></a>
 
 ??? example "Largest BST Subtree"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/largest-bst-subtree.py"
     ```
 
+<a id="least-common-ancestor"></a>
+
 ??? example "Least Common Ancestor"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/least-common-ancestor.py"
     ```
+
+<a id="longest-unival-path"></a>
 
 ??? example "Longest Unival Path"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/longest-unival-path.py"
     ```
 
+<a id="dfs-bottom-up-valid-bst"></a>
+
 ??? example "Valid BST"
     ```python
     --8<-- "algorithms/trees/dfs/bottom-up/valid-bst.py"
     ```
 
-### Boundary Walk (3)
+### Boundary Walk (3) {#dfs-boundary-walk}
+
+<a id="binary-tree-to-ll"></a>
 
 ??? example "Binary Tree to LL"
     ```python
     --8<-- "algorithms/trees/dfs/boundary-walk/binary-tree-to-ll.py"
     ```
 
+<a id="convert-bst-to-dll"></a>
+
 ??? example "Convert BST to Dll"
     ```python
     --8<-- "algorithms/trees/dfs/boundary-walk/convert-bst-to-dll.py"
     ```
+
+<a id="kth-smallest-bst"></a>
 
 ??? example "Kth Smallest BST"
     ```python
     --8<-- "algorithms/trees/dfs/boundary-walk/kth-smallest-bst.py"
     ```
 
-### Top Down (7)
+### Top Down (7) {#dfs-top-down}
 
 
+
+<a id="binary-tree-paths"></a>
 
 ??? example "Binary Tree Paths"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/binary-tree-paths.py"
     ```
 
+<a id="dfs-top-down-height-k-ary-tree"></a>
+
 ??? example "Height K Ary Tree"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/height-k-ary-tree.py"
     ```
+
+<a id="invert-binary-tree"></a>
 
 ??? example "Invert Binary Tree"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/invert-binary-tree.py"
     ```
 
+<a id="path-sum-i"></a>
+
 ??? example "Path Sum I"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/path-sum-I.py"
     ```
+
+<a id="path-sum-ii"></a>
 
 ??? example "Path Sum II"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/path-sum-II.py"
     ```
 
+<a id="path-sum-iii"></a>
+
 ??? example "Path Sum III"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/path-sum-iii.py"
     ```
+
+<a id="dfs-top-down-upside-down-binary-tree"></a>
 
 ??? example "Upside Down Binary Tree"
     ```python
     --8<-- "algorithms/trees/dfs/top-down/upside-down-binary-tree.py"
     ```
 
-## Iterative (4)
+## Iterative (4) {#iterative}
+
+<a id="binary-tree-iterator"></a>
 
 ??? example "Binary Tree Iterator"
     ```python
     --8<-- "algorithms/trees/iterative/binary-tree-iterator.py"
     ```
 
+<a id="inorder-traversal"></a>
+
 ??? example "Inorder Traversal"
     ```python
     --8<-- "algorithms/trees/iterative/inorder-traversal.py"
     ```
+
+<a id="postorder-traversal"></a>
 
 ??? example "Postorder Traversal"
     ```python
     --8<-- "algorithms/trees/iterative/postorder-traversal.py"
     ```
 
+<a id="preorder-iterative"></a>
+
 ??? example "Preorder Iterative"
     ```python
     --8<-- "algorithms/trees/iterative/preorder-iterative.py"
     ```
 
-## Tree Construction (6)
+## Tree Construction (6) {#tree-construction}
+
+<a id="binary-tree-from-inorder-postorder"></a>
 
 ??? example "Binary Tree From Inorder Postorder"
     ```python
     --8<-- "algorithms/trees/tree-construction/binary-tree-from-inorder-postorder.py"
     ```
 
+<a id="binary-tree-from-inorder-preorder"></a>
+
 ??? example "Binary Tree From Inorder Preorder"
     ```python
     --8<-- "algorithms/trees/tree-construction/binary-tree-from-inorder-preorder.py"
     ```
+
+<a id="serialize-deserialize-binary-tree"></a>
 
 ??? example "Serialize Deserialize Binary Tree"
     ```python
     --8<-- "algorithms/trees/tree-construction/serialize-deserialize-binary-tree.py"
     ```
 
+<a id="serialize-deserialize-bst"></a>
+
 ??? example "Serialize Deserialize BST"
     ```python
     --8<-- "algorithms/trees/tree-construction/serialize-deserialize-bst.py"
     ```
 
+<a id="sorted-array-to-bst"></a>
+
 ??? example "Sorted Array to BST"
     ```python
     --8<-- "algorithms/trees/tree-construction/sorted-array-to-bst.py"
     ```
+
+<a id="sorted-list-to-bst"></a>
 
 ??? example "Sorted List to BST"
     ```python

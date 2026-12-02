@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "algorithms"
 OUT = ROOT / "docs" / "algorithms"
 MKDOCS = ROOT / "mkdocs.yml"
+SITE = "https://atolat.github.io/the-grind/algorithms"
 TRACKER = "https://docs.google.com/spreadsheets/d/1kfwqkKBKsxXx6uWNVsuavkLJKEvRrSl8ZcTCSYPERZE/edit?usp=sharing"
 CODE_EXT = {".py": "python", ".java": "java", ".go": "go", ".cpp": "cpp", ".c": "c", ".js": "javascript", ".ts": "typescript", ".sql": "sql"}
 
@@ -93,19 +94,45 @@ def problems_in(folder: Path) -> list[dict]:
     for stem in stems:
         codes = [p for p in sorted(folder.glob(stem + ".*")) if p.suffix in CODE_EXT]
         meta, notes = read_notes(folder / (stem + ".md"))
-        items.append({"stem": stem, "codes": codes, "meta": meta, "notes": notes})
+        notes_path = folder / (stem + ".md")
+        items.append({"stem": stem, "codes": codes, "meta": meta, "notes": notes,
+                      "notes_path": notes_path if notes_path.exists() else None})
     return items
 
 
-def problem_block(p: dict) -> str:
+def slug(text: str) -> str:
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", text.lower())).strip("-")
+
+
+LINKS: dict[str, str] = {}   # repo path of a solution/notes file -> its URL on the site
+_used_ids: set[str] = set()   # anchors already used on the page being built
+
+
+def anchor_for(stem: str, pattern_anchor: str) -> str:
+    """Stable per-problem anchor: the problem slug, or pattern-slug when it repeats on the page."""
+    a = slug(stem)
+    if a in _used_ids:
+        a = f"{pattern_anchor}-{a}" if pattern_anchor else a
+    n, base = 2, a
+    while a in _used_ids:
+        a, n = f"{base}-{n}", n + 1
+    _used_ids.add(a)
+    return a
+
+
+def problem_block(p: dict, topic: str = "", pattern_anchor: str = "") -> str:
     meta = p["meta"]
+    aid = anchor_for(p["stem"], pattern_anchor)
+    for f in p["codes"] + [p.get("notes_path")]:
+        if f:
+            LINKS[f.relative_to(ROOT).as_posix()] = f"{SITE}/{topic}/#{aid}"
     status = meta.get("status", "")
     kind = {"stuck": "failure", "revisit": "warning"}.get(status, "example")
     head = title(p["stem"])
     bits = [b for b in (meta.get("difficulty"), meta.get("solved") and f"solved {meta['solved']}",
                         status and status != "solved" and status) if b]
     label = head + (f" · {' · '.join(bits)}" if bits else "")
-    lines = [f'??? {kind} "{label}"']
+    lines = [f'<a id="{aid}"></a>', "", f'??? {kind} "{label}"']
     if meta.get("leetcode"):
         lines.append(f"    [Problem on LeetCode]({meta['leetcode']})\n")
     if p["notes"]:
@@ -119,26 +146,40 @@ def problem_block(p: dict) -> str:
     return "\n".join(lines)
 
 
-def section(folder: Path, depth: int) -> tuple[str, int]:
+def section(folder: Path, depth: int, topic: str = "", prefix: str = "") -> tuple[str, int]:
     parts, count = [], 0
     readme = next((p for p in folder.iterdir() if p.is_file() and is_readme(p)), None)
     if readme:
         parts.append(re.sub(r"^#+ .*\n", "", readme.read_text(encoding="utf-8"), count=1).strip() + "\n")
     probs = problems_in(folder)
     count += len(probs)
-    parts += [problem_block(p) for p in probs]
+    parts += [problem_block(p, topic, prefix) for p in probs]
     for sub in sorted(d for d in folder.iterdir() if d.is_dir() and not d.name.startswith(".")):
-        body, n = section(sub, depth + 1)
+        sub_anchor = "-".join(x for x in (prefix, slug(sub.name)) if x)
+        _used_ids.add(sub_anchor)
+        body, n = section(sub, depth + 1, topic, sub_anchor)
         if n:
-            parts.append(f"{'#' * (depth + 1)} {title(sub.name)} ({n})\n\n{body}")
+            parts.append(f"{'#' * (depth + 1)} {title(sub.name)} ({n}) {{#{sub_anchor}}}\n\n{body}")
             count += n
     return "\n".join(parts), count
 
 
 def main() -> None:
+    import sys
+    if len(sys.argv) == 3 and sys.argv[1] == "--url":
+        build(write=False)
+        want = Path(sys.argv[2]).resolve().relative_to(ROOT).as_posix() if Path(sys.argv[2]).exists() else sys.argv[2]
+        url = LINKS.get(want)
+        print(url or f"no page entry for {want}")
+        sys.exit(0 if url else 1)
+    build(write=True)
+
+
+def build(write: bool = True) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    for old in OUT.glob("*.md"):
-        old.unlink()
+    if write:
+        for old in OUT.glob("*.md"):
+            old.unlink()
     folders = [d for d in SRC.iterdir() if d.is_dir() and not d.name.startswith(".")]
     order = [d for k in TOPICS for d in folders if d.name == k] + sorted(
         (d for d in folders if d.name not in TOPICS), key=lambda d: d.name)
@@ -146,11 +187,13 @@ def main() -> None:
     nav, rows, total, recent = [], [], 0, []
     for d in order:
         name = TOPICS.get(d.name, title(d.name))
-        body, n = section(d, 1)
+        _used_ids.clear()
+        body, n = section(d, 1, d.name)
         if not n:
             continue
         total += n
-        (OUT / f"{d.name}.md").write_text(
+        if write:
+            (OUT / f"{d.name}.md").write_text(
             f"<!-- Generated by tools/algo_site.py from algorithms/{d.name}/. Edit notes there, not here. -->\n"
             f"# {name}\n\n{n} problems.\n\n{body}\n", encoding="utf-8")
         nav.append(f'      - "{name}": algorithms/{d.name}.md')
@@ -161,6 +204,8 @@ def main() -> None:
                 if meta.get("solved"):
                     recent.append((meta["solved"], title(notes.stem), d.name, meta.get("status", "solved")))
 
+    if not write:
+        return
     recent.sort(reverse=True)
     recent_md = "\n".join(f"| {s} | [{t}]({topic}.md) | {st} |" for s, t, topic, st in recent[:15])
     (OUT / "index.md").write_text(

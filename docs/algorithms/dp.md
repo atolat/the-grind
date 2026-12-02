@@ -3,195 +3,269 @@
 
 37 problems.
 
-## 0 1 Knapsack (4)
+## 0 1 Knapsack (4) {#0-1-knapsack}
+
+<a id="knapsack"></a>
 
 ??? example "Knapsack"
     ```python
     --8<-- "algorithms/dp/0-1-knapsack/knapsack.py"
     ```
 
+<a id="last-stone-weight-ii"></a>
+
 ??? example "Last Stone Weight II"
     ```python
     --8<-- "algorithms/dp/0-1-knapsack/last-stone-weight-ii.py"
     ```
+
+<a id="partition-equal-subset-sum"></a>
 
 ??? example "Partition Equal Subset Sum"
     ```python
     --8<-- "algorithms/dp/0-1-knapsack/partition-equal-subset-sum.py"
     ```
 
+<a id="subset-sum"></a>
+
 ??? example "Subset Sum"
     ```python
     --8<-- "algorithms/dp/0-1-knapsack/subset-sum.py"
     ```
 
-## Counting (11)
+## Counting (11) {#counting}
+
+<a id="nth-tribonacci-number"></a>
 
 ??? example "Nth Tribonacci Number"
     ```python
     --8<-- "algorithms/dp/counting/Nth-tribonacci-number.py"
     ```
 
+<a id="climbing-stairs"></a>
+
 ??? example "Climbing Stairs"
     ```python
     --8<-- "algorithms/dp/counting/climbing-stairs.py"
     ```
+
+<a id="coin-change-ii"></a>
 
 ??? example "Coin Change II"
     ```python
     --8<-- "algorithms/dp/counting/coin-change-ii.py"
     ```
 
+<a id="domino-tromino-tiling"></a>
+
 ??? example "Domino Tromino Tiling"
     ```python
     --8<-- "algorithms/dp/counting/domino-tromino-tiling.py"
     ```
+
+<a id="fib"></a>
 
 ??? example "Fib"
     ```python
     --8<-- "algorithms/dp/counting/fib.py"
     ```
 
+<a id="knight-dialer"></a>
+
 ??? example "Knight Dialer"
     ```python
     --8<-- "algorithms/dp/counting/knight-dialer.py"
     ```
+
+<a id="paint-fences"></a>
 
 ??? example "Paint Fences"
     ```python
     --8<-- "algorithms/dp/counting/paint-fences.py"
     ```
 
+<a id="pascal"></a>
+
 ??? example "Pascal"
     ```python
     --8<-- "algorithms/dp/counting/pascal.py"
     ```
+
+<a id="pascal-ii"></a>
 
 ??? example "Pascal II"
     ```python
     --8<-- "algorithms/dp/counting/pascal-ii.py"
     ```
 
+<a id="unique-paths"></a>
+
 ??? example "Unique Paths"
     ```python
     --8<-- "algorithms/dp/counting/unique-paths.py"
     ```
+
+<a id="unique-paths-ii"></a>
 
 ??? example "Unique Paths II"
     ```python
     --8<-- "algorithms/dp/counting/unique-paths-ii.py"
     ```
 
-## Optimization (9)
+## Optimization (9) {#optimization}
+
+<a id="house-robber"></a>
 
 ??? example "House Robber"
     ```python
     --8<-- "algorithms/dp/optimization/house-robber.py"
     ```
 
+<a id="house-robber-ii"></a>
+
 ??? example "House Robber II"
     ```python
     --8<-- "algorithms/dp/optimization/house-robber-ii.py"
     ```
+
+<a id="integer-break"></a>
 
 ??? example "Integer Break"
     ```python
     --8<-- "algorithms/dp/optimization/integer-break.py"
     ```
 
+<a id="jump-game-ii"></a>
+
 ??? example "Jump Game II"
     ```python
     --8<-- "algorithms/dp/optimization/jump-game-ii.py"
     ```
+
+<a id="min-cost-climbing-stairs"></a>
 
 ??? example "Min Cost Climbing Stairs"
     ```python
     --8<-- "algorithms/dp/optimization/min-cost-climbing-stairs.py"
     ```
 
+<a id="min-path-sum"></a>
+
 ??? example "Min Path Sum"
     ```python
     --8<-- "algorithms/dp/optimization/min-path-sum.py"
     ```
+
+<a id="paint-house-ii"></a>
 
 ??? example "Paint House II"
     ```python
     --8<-- "algorithms/dp/optimization/paint-house-ii.py"
     ```
 
+<a id="paint-houses"></a>
+
 ??? example "Paint Houses"
     ```python
     --8<-- "algorithms/dp/optimization/paint-houses.py"
     ```
+
+<a id="triangle"></a>
 
 ??? example "Triangle"
     ```python
     --8<-- "algorithms/dp/optimization/triangle.py"
     ```
 
-## Substrings and Subsequences (12)
+## Substrings and Subsequences (12) {#substrings-and-subsequences}
+
+<a id="delete-operation-for-two-strings"></a>
 
 ??? example "Delete Operation For Two Strings"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/delete-operation-for-two-strings.py"
     ```
 
+<a id="edit-distance"></a>
+
 ??? example "Edit Distance"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/edit-distance.py"
     ```
+
+<a id="longest-common-subsequence"></a>
 
 ??? example "Longest Common Subsequence"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/longest-common-subsequence.py"
     ```
 
+<a id="longest-common-substring"></a>
+
 ??? example "Longest Common Substring"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/longest-common-substring.py"
     ```
+
+<a id="longest-increasing-subsequence"></a>
 
 ??? example "Longest Increasing Subsequence"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/longest-increasing-subsequence.py"
     ```
 
+<a id="longest-repeating-subsequence"></a>
+
 ??? example "Longest Repeating Subsequence"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/longest-repeating-subsequence.py"
     ```
+
+<a id="maximum-sum-increasing-subsequence"></a>
 
 ??? example "Maximum Sum Increasing Subsequence"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/maximum-sum-increasing-subsequence.py"
     ```
 
+<a id="minimum-deletions-and-insertions"></a>
+
 ??? example "Minimum Deletions and Insertions"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/minimum-deletions-and-insertions.py"
     ```
+
+<a id="minimum-deletions-to-make-sequence-sorted"></a>
 
 ??? example "Minimum Deletions to Make Sequence Sorted"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/minimum-deletions-to-make-sequence-sorted.py"
     ```
 
+<a id="russion-doll-envelopes"></a>
+
 ??? example "Russion Doll Envelopes"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/russion-doll-envelopes.py"
     ```
+
+<a id="shortest-common-supersequence"></a>
 
 ??? example "Shortest Common Supersequence"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/shortest-common-supersequence.py"
     ```
 
+<a id="tempcoderunnerfile"></a>
+
 ??? example "TempCodeRunnerFile"
     ```python
     --8<-- "algorithms/dp/substrings-and-subsequences/tempCodeRunnerFile.py"
     ```
 
-## Unbounded Knapsack (1)
+## Unbounded Knapsack (1) {#unbounded-knapsack}
+
+<a id="coin-change"></a>
 
 ??? example "Coin Change"
     ```python

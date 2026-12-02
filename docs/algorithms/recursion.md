@@ -3,154 +3,214 @@
 
 30 problems.
 
+<a id="biological-hazards"></a>
+
 ??? example "Biological Hazards"
     ```python
     --8<-- "algorithms/recursion/biological-hazards.py"
     ```
+
+<a id="calculate-combinations"></a>
 
 ??? example "Calculate Combinations"
     ```python
     --8<-- "algorithms/recursion/calculate_combinations.py"
     ```
 
+<a id="expressions-evaluate-to-target"></a>
+
 ??? example "Expressions Evaluate to Target"
     ```python
     --8<-- "algorithms/recursion/expressions-evaluate-to-target.py"
     ```
+
+<a id="letter-permutations"></a>
 
 ??? example "Letter Permutations"
     ```python
     --8<-- "algorithms/recursion/letter_permutations.py"
     ```
 
-## Backtracking (17)
+## Backtracking (17) {#backtracking}
+
+<a id="binary-strings"></a>
 
 ??? example "Binary Strings"
     ```python
     --8<-- "algorithms/recursion/backtracking/binary_strings.py"
     ```
 
+<a id="binary-strings-slate"></a>
+
 ??? example "Binary Strings Slate"
     ```python
     --8<-- "algorithms/recursion/backtracking/binary_strings_slate.py"
     ```
+
+<a id="combination-sum"></a>
 
 ??? example "Combination Sum"
     ```python
     --8<-- "algorithms/recursion/backtracking/combination-sum.py"
     ```
 
+<a id="combination-sum-ii"></a>
+
 ??? example "Combination Sum II"
     ```python
     --8<-- "algorithms/recursion/backtracking/combination-sum-ii.py"
     ```
+
+<a id="combinations-of-size"></a>
 
 ??? example "Combinations of Size"
     ```python
     --8<-- "algorithms/recursion/backtracking/combinations_of_size.py"
     ```
 
+<a id="find-all-subsets"></a>
+
 ??? example "Find All Subsets"
     ```python
     --8<-- "algorithms/recursion/backtracking/find_all_subsets.py"
     ```
+
+<a id="generate-parenthesis"></a>
 
 ??? example "Generate Parenthesis"
     ```python
     --8<-- "algorithms/recursion/backtracking/generate-parenthesis.py"
     ```
 
+<a id="n-queens"></a>
+
 ??? example "N Queens"
     ```python
     --8<-- "algorithms/recursion/backtracking/n-queens.py"
     ```
+
+<a id="palindrome-partitioning"></a>
 
 ??? example "Palindrome Partitioning"
     ```python
     --8<-- "algorithms/recursion/backtracking/palindrome-partitioning.py"
     ```
 
+<a id="permutations-ii"></a>
+
 ??? example "Permutations II"
     ```python
     --8<-- "algorithms/recursion/backtracking/permutations-ii.py"
     ```
+
+<a id="permute-leetcode"></a>
 
 ??? example "Permute Leetcode"
     ```python
     --8<-- "algorithms/recursion/backtracking/permute_leetcode.py"
     ```
 
+<a id="phone-number-mnemonics"></a>
+
 ??? example "Phone Number Mnemonics"
     ```python
     --8<-- "algorithms/recursion/backtracking/phone-number-mnemonics.py"
     ```
+
+<a id="print-all-permutations"></a>
 
 ??? example "Print All Permutations"
     ```python
     --8<-- "algorithms/recursion/backtracking/print_all_permutations.py"
     ```
 
+<a id="strings-from-wildcard"></a>
+
 ??? example "Strings From Wildcard"
     ```python
     --8<-- "algorithms/recursion/backtracking/strings-from-wildcard.py"
     ```
+
+<a id="subsets-ii"></a>
 
 ??? example "Subsets II"
     ```python
     --8<-- "algorithms/recursion/backtracking/subsets-ii.py"
     ```
 
+<a id="unique-permutations"></a>
+
 ??? example "Unique Permutations"
     ```python
     --8<-- "algorithms/recursion/backtracking/unique_permutations.py"
     ```
+
+<a id="unique-subsets"></a>
 
 ??? example "Unique Subsets"
     ```python
     --8<-- "algorithms/recursion/backtracking/unique_subsets.py"
     ```
 
-## Classic (3)
+## Classic (3) {#classic}
+
+<a id="fibonacci"></a>
 
 ??? example "Fibonacci"
     ```python
     --8<-- "algorithms/recursion/classic/fibonacci.py"
     ```
 
+<a id="power"></a>
+
 ??? example "Power"
     ```python
     --8<-- "algorithms/recursion/classic/power.py"
     ```
+
+<a id="towers-of-hanoi"></a>
 
 ??? example "Towers of Hanoi"
     ```python
     --8<-- "algorithms/recursion/classic/towers_of_hanoi.py"
     ```
 
-## Patterns (6)
+## Patterns (6) {#patterns}
+
+<a id="patterns-backtracking"></a>
 
 ??? example "Backtracking"
     ```python
     --8<-- "algorithms/recursion/patterns/backtracking.py"
     ```
 
+<a id="combinations"></a>
+
 ??? example "Combinations"
     ```python
     --8<-- "algorithms/recursion/patterns/combinations.py"
     ```
 
+<a id="notes"></a>
+
 ??? example "Notes"
     #TODO#
+
+<a id="permutations"></a>
 
 ??? example "Permutations"
     ```python
     --8<-- "algorithms/recursion/patterns/permutations.py"
     ```
 
+<a id="subsets"></a>
+
 ??? example "Subsets"
     ```python
     --8<-- "algorithms/recursion/patterns/subsets.py"
     ```
+
+<a id="substrings"></a>
 
 ??? example "Substrings"
     ```python

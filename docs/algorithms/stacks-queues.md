@@ -3,30 +3,42 @@
 
 6 problems.
 
+<a id="daily-temperature"></a>
+
 ??? example "Daily Temperature"
     ```python
     --8<-- "algorithms/stacks-queues/daily-temperature.py"
     ```
+
+<a id="evaluate-rpn"></a>
 
 ??? example "Evaluate Rpn"
     ```python
     --8<-- "algorithms/stacks-queues/evaluate-rpn.py"
     ```
 
+<a id="exclusive-time"></a>
+
 ??? example "Exclusive Time"
     ```python
     --8<-- "algorithms/stacks-queues/exclusive-time.py"
     ```
+
+<a id="next-greater-element-ii"></a>
 
 ??? example "Next Greater Element II"
     ```python
     --8<-- "algorithms/stacks-queues/next-greater-element-ii.py"
     ```
 
+<a id="remove-k-digits"></a>
+
 ??? example "Remove K Digits"
     ```python
     --8<-- "algorithms/stacks-queues/remove-k-digits.py"
     ```
+
+<a id="valid-parenthesis"></a>
 
 ??? example "Valid Parenthesis"
     ```python

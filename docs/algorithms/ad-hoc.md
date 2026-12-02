@@ -3,45 +3,63 @@
 
 9 problems.
 
+<a id="days-of-week"></a>
+
 ??? example "Days of Week"
     ```python
     --8<-- "algorithms/ad-hoc/days-of-week.py"
     ```
+
+<a id="favourite-genres"></a>
 
 ??? example "Favourite Genres"
     ```python
     --8<-- "algorithms/ad-hoc/favourite-genres.py"
     ```
 
+<a id="largest-integer"></a>
+
 ??? example "Largest Integer"
     ```python
     --8<-- "algorithms/ad-hoc/largest-integer.py"
     ```
+
+<a id="max-possible-value"></a>
 
 ??? example "Max Possible Value"
     ```python
     --8<-- "algorithms/ad-hoc/max-possible-value.py"
     ```
 
+<a id="most-common-words"></a>
+
 ??? example "Most Common Words"
     ```python
     --8<-- "algorithms/ad-hoc/most-common-words.py"
     ```
+
+<a id="network-rank"></a>
 
 ??? example "Network Rank"
     ```python
     --8<-- "algorithms/ad-hoc/network-rank.py"
     ```
 
+<a id="optimum-utilization"></a>
+
 ??? example "Optimum Utilization"
     ```python
     --8<-- "algorithms/ad-hoc/optimum-utilization.py"
     ```
 
+<a id="reorder-data-in-log-files"></a>
+
 ??? example "Reorder Data in Log Files"
     ```python
     --8<-- "algorithms/ad-hoc/reorder-data-in-log-files.py"
     ```
+
+<a id="top-n-buzzwords"></a>
 
 ??? example "Top N Buzzwords"
     ```python

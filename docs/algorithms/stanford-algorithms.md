@@ -3,17 +3,23 @@
 
 3 problems.
 
-## Divide and Conquer (3)
+## Divide and Conquer (3) {#divide-and-conquer}
+
+<a id="inversions"></a>
 
 ??? example "Inversions"
     ```python
     --8<-- "algorithms/stanford-algorithms/divide-and-conquer/inversions.py"
     ```
 
+<a id="karatsuba-mult"></a>
+
 ??? example "Karatsuba Mult"
     ```python
     --8<-- "algorithms/stanford-algorithms/divide-and-conquer/karatsuba_mult.py"
     ```
+
+<a id="recursive-mult"></a>
 
 ??? example "Recursive Mult"
     ```python

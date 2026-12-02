@@ -3,145 +3,203 @@
 
 29 problems.
 
+<a id="find-smallest-letter-greater-than"></a>
+
 ??? example "Find Smallest Letter Greater Than"
     ```python
     --8<-- "algorithms/searching/Find-Smallest-Letter-Greater-Than.py"
     ```
+
+<a id="fixed-point"></a>
 
 ??? example "Fixed Point"
     ```python
     --8<-- "algorithms/searching/Fixed-Point.py"
     ```
 
+<a id="arranging-coins"></a>
+
 ??? example "Arranging Coins"
     ```python
     --8<-- "algorithms/searching/arranging-coins.py"
     ```
+
+<a id="binary-search"></a>
 
 ??? example "Binary Search"
     ```python
     --8<-- "algorithms/searching/binary-search.py"
     ```
 
+<a id="epi-real-sqrt"></a>
+
 ??? example "Epi Real Sqrt"
     ```python
     --8<-- "algorithms/searching/epi_real_sqrt.py"
     ```
+
+<a id="find-in-mountain-array"></a>
 
 ??? example "Find in Mountain Array"
     ```python
     --8<-- "algorithms/searching/find-in-mountain-array.py"
     ```
 
+<a id="find-peak-element"></a>
+
 ??? example "Find Peak Element"
     ```python
     --8<-- "algorithms/searching/find-peak-element.py"
     ```
+
+<a id="first-and-last-position"></a>
 
 ??? example "First and Last Position"
     ```python
     --8<-- "algorithms/searching/first-and-last-position.py"
     ```
 
+<a id="guess-higher-lower"></a>
+
 ??? example "Guess Higher Lower"
     ```python
     --8<-- "algorithms/searching/guess-higher-lower.py"
     ```
+
+<a id="koko-eating-bananas"></a>
 
 ??? example "Koko Eating Bananas"
     ```python
     --8<-- "algorithms/searching/koko-eating-bananas.py"
     ```
 
+<a id="kth-smallest-in-matrix-bs"></a>
+
 ??? example "Kth Smallest in Matrix Bs"
     ```python
     --8<-- "algorithms/searching/kth-smallest-in-matrix-bs.py"
     ```
+
+<a id="majority-element-sorted-array"></a>
 
 ??? example "Majority Element Sorted Array"
     ```python
     --8<-- "algorithms/searching/majority-element-sorted-array.py"
     ```
 
+<a id="min-capacity-to-ship-packages"></a>
+
 ??? example "Min Capacity to Ship Packages"
     ```python
     --8<-- "algorithms/searching/min-capacity-to-ship-packages.py"
     ```
+
+<a id="min-in-rotated-sorted-array"></a>
 
 ??? example "Min in Rotated Sorted Array"
     ```python
     --8<-- "algorithms/searching/min-in-rotated-sorted-array.py"
     ```
 
+<a id="min-in-rotated-sorted-array-ii"></a>
+
 ??? example "Min in Rotated Sorted Array II"
     ```python
     --8<-- "algorithms/searching/min-in-rotated-sorted-array-ii.py"
     ```
+
+<a id="minimize-max-dist"></a>
 
 ??? example "Minimize Max Dist"
     ```python
     --8<-- "algorithms/searching/minimize-max-dist.py"
     ```
 
+<a id="missing-element-in-sorted-array"></a>
+
 ??? example "Missing Element in Sorted Array"
     ```python
     --8<-- "algorithms/searching/missing-element-in-sorted-array.py"
     ```
+
+<a id="missing-number-in-ap"></a>
 
 ??? example "Missing Number in Ap"
     ```python
     --8<-- "algorithms/searching/missing-number-in-ap.py"
     ```
 
+<a id="peak-in-mountain-array"></a>
+
 ??? example "Peak in Mountain Array"
     ```python
     --8<-- "algorithms/searching/peak-in-mountain-array.py"
     ```
+
+<a id="product-suggestions"></a>
 
 ??? example "Product Suggestions"
     ```python
     --8<-- "algorithms/searching/product-suggestions.py"
     ```
 
+<a id="search-2d-ii"></a>
+
 ??? example "Search 2D II"
     ```python
     --8<-- "algorithms/searching/search-2d-ii.py"
     ```
+
+<a id="search-2d-matrix"></a>
 
 ??? example "Search 2D Matrix"
     ```python
     --8<-- "algorithms/searching/search-2d-matrix.py"
     ```
 
+<a id="search-in-array-unknown-size"></a>
+
 ??? example "Search in Array Unknown Size"
     ```python
     --8<-- "algorithms/searching/search-in-array-unknown-size.py"
     ```
+
+<a id="search-in-rotated-sorted-array"></a>
 
 ??? example "Search in Rotated Sorted Array"
     ```python
     --8<-- "algorithms/searching/search-in-rotated-sorted-array.py"
     ```
 
+<a id="search-in-rotated-sorted-array-ii"></a>
+
 ??? example "Search in Rotated Sorted Array II"
     ```python
     --8<-- "algorithms/searching/search-in-rotated-sorted-array-ii.py"
     ```
+
+<a id="search-insert-position"></a>
 
 ??? example "Search Insert Position"
     ```python
     --8<-- "algorithms/searching/search-insert-position.py"
     ```
 
+<a id="single-element-in-sorted-array"></a>
+
 ??? example "Single Element in Sorted Array"
     ```python
     --8<-- "algorithms/searching/single-element-in-sorted-array.py"
     ```
 
+<a id="valid-mountain-array"></a>
+
 ??? example "Valid Mountain Array"
     ```python
     --8<-- "algorithms/searching/valid-mountain-array.py"
     ```
+
+<a id="valid-perfect-square"></a>
 
 ??? example "Valid Perfect Square"
     ```python

@@ -66,32 +66,44 @@ access (like at a time 10 memebers are allowed to access database server, 4 memb
     - LIFO Queue: q = queue.LifoQueue()
     - Priority Queue: q=queue.PriorityQueue(). If the data is non-numeric, we have to provide our data in the form of tuple - (x,y) - x is priority, y is element
 
+<a id="print-in-order"></a>
+
 ??? example "Print in Order"
     ```python
     --8<-- "algorithms/multithreading/print-in-order.py"
     ```
 
-## Fundamentals (5)
+## Fundamentals (5) {#fundamentals}
+
+<a id="condition-demo"></a>
 
 ??? example "Condition Demo"
     ```python
     --8<-- "algorithms/multithreading/fundamentals/condition-demo.py"
     ```
 
+<a id="creating-threads"></a>
+
 ??? example "Creating Threads"
     ```python
     --8<-- "algorithms/multithreading/fundamentals/creating-threads.py"
     ```
+
+<a id="event-demo"></a>
 
 ??? example "Event Demo"
     ```python
     --8<-- "algorithms/multithreading/fundamentals/event-demo.py"
     ```
 
+<a id="lock-demo"></a>
+
 ??? example "Lock Demo"
     ```python
     --8<-- "algorithms/multithreading/fundamentals/lock-demo.py"
     ```
+
+<a id="queue-demo"></a>
 
 ??? example "Queue Demo"
     ```python

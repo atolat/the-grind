@@ -3,156 +3,216 @@
 
 30 problems.
 
+<a id="campus-bikes"></a>
+
 ??? example "Campus Bikes"
     ```python
     --8<-- "algorithms/greedy/campus-bikes.py"
     ```
+
+<a id="distribute-candies"></a>
 
 ??? example "Distribute Candies"
     ```python
     --8<-- "algorithms/greedy/distribute-candies.py"
     ```
 
+<a id="jump-game"></a>
+
 ??? example "Jump Game"
     ```python
     --8<-- "algorithms/greedy/jump-game.py"
     ```
+
+<a id="jump-game-ii"></a>
 
 ??? example "Jump Game II"
     ```python
     --8<-- "algorithms/greedy/jump-game-ii.py"
     ```
 
+<a id="robot-bounded-in-a-circle"></a>
+
 ??? example "Robot Bounded in a Circle"
     ```python
     --8<-- "algorithms/greedy/robot-bounded-in-a-circle.py"
     ```
 
-## Heaps (16)
+## Heaps (16) {#heaps}
+
+<a id="frequency-sort"></a>
 
 ??? example "Frequency Sort"
     ```python
     --8<-- "algorithms/greedy/heaps/frequency-sort.py"
     ```
 
+<a id="k-closest-elements"></a>
+
 ??? example "K Closest Elements"
     ```python
     --8<-- "algorithms/greedy/heaps/k-closest-elements.py"
     ```
+
+<a id="k-closest-to-origin"></a>
 
 ??? example "K Closest to Origin"
     ```python
     --8<-- "algorithms/greedy/heaps/k-closest-to-origin.py"
     ```
 
+<a id="k-pairs-smallest-sum"></a>
+
 ??? example "K Pairs Smallest Sum"
     ```python
     --8<-- "algorithms/greedy/heaps/k-pairs-smallest-sum.py"
     ```
+
+<a id="kth-smallest-in-matrix"></a>
 
 ??? example "Kth Smallest in Matrix"
     ```python
     --8<-- "algorithms/greedy/heaps/kth-smallest-in matrix.py"
     ```
 
+<a id="max-distinct-elements"></a>
+
 ??? example "Max Distinct Elements"
     ```python
     --8<-- "algorithms/greedy/heaps/max-distinct-elements.py"
     ```
+
+<a id="min-cost-to-connect-ropes"></a>
 
 ??? example "Min Cost to Connect Ropes"
     ```python
     --8<-- "algorithms/greedy/heaps/min-cost-to-connect-ropes.py"
     ```
 
+<a id="rearrange-string"></a>
+
 ??? example "Rearrange String"
     ```python
     --8<-- "algorithms/greedy/heaps/rearrange-string.py"
     ```
+
+<a id="rearrange-string-k-apart"></a>
 
 ??? example "Rearrange String K Apart"
     ```python
     --8<-- "algorithms/greedy/heaps/rearrange-string-k-apart.py"
     ```
 
+<a id="smallest-range-covering-numbers"></a>
+
 ??? example "Smallest Range Covering Numbers"
     ```python
     --8<-- "algorithms/greedy/heaps/smallest-range-covering-numbers.py"
     ```
+
+<a id="streaming-kth-largest"></a>
 
 ??? example "Streaming Kth Largest"
     ```python
     --8<-- "algorithms/greedy/heaps/streaming_kth_largest.py"
     ```
 
+<a id="sum-of-elements"></a>
+
 ??? example "Sum of Elements"
     ```python
     --8<-- "algorithms/greedy/heaps/sum-of-elements.py"
     ```
+
+<a id="task-scheduler"></a>
 
 ??? example "Task Scheduler"
     ```python
     --8<-- "algorithms/greedy/heaps/task-scheduler.py"
     ```
 
+<a id="top-k-frequent"></a>
+
 ??? example "Top K Frequent"
     ```python
     --8<-- "algorithms/greedy/heaps/top-K-frequent.py"
     ```
+
+<a id="top-k-largest"></a>
 
 ??? example "Top K Largest"
     ```python
     --8<-- "algorithms/greedy/heaps/top-k-largest.py"
     ```
 
+<a id="top-k-smallest"></a>
+
 ??? example "Top K Smallest"
     ```python
     --8<-- "algorithms/greedy/heaps/top-k-smallest.py"
     ```
 
-## Intervals (8)
+## Intervals (8) {#intervals}
+
+<a id="cpu-max-load"></a>
 
 ??? example "Cpu Max Load"
     ```python
     --8<-- "algorithms/greedy/intervals/cpu-max-load.py"
     ```
 
+<a id="employee-free-time"></a>
+
 ??? example "Employee Free Time"
     ```python
     --8<-- "algorithms/greedy/intervals/employee-free-time.py"
     ```
+
+<a id="insert-interval"></a>
 
 ??? example "Insert Interval"
     ```python
     --8<-- "algorithms/greedy/intervals/insert-interval.py"
     ```
 
+<a id="interval-intersection"></a>
+
 ??? example "Interval Intersection"
     ```python
     --8<-- "algorithms/greedy/intervals/interval_intersection.py"
     ```
+
+<a id="max-cpu-load"></a>
 
 ??? example "Max Cpu Load"
     ```python
     --8<-- "algorithms/greedy/intervals/max-cpu-load.py"
     ```
 
+<a id="meeting-rooms-ii"></a>
+
 ??? example "Meeting Rooms II"
     ```python
     --8<-- "algorithms/greedy/intervals/meeting-rooms-ii.py"
     ```
+
+<a id="meeting-rooms"></a>
 
 ??? example "Meeting Rooms"
     ```python
     --8<-- "algorithms/greedy/intervals/meeting_rooms.py"
     ```
 
+<a id="merge-intervals"></a>
+
 ??? example "Merge Intervals"
     ```python
     --8<-- "algorithms/greedy/intervals/merge-intervals.py"
     ```
 
-## Misc (1)
+## Misc (1) {#misc}
+
+<a id="non-decreasing-array"></a>
 
 ??? example "Non Decreasing Array"
     ```python

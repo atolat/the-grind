@@ -3,186 +3,258 @@
 
 96 problems.
 
+<a id="favorite-genres"></a>
+
 ??? example "Favorite Genres"
     ```python
     --8<-- "algorithms/strings-arrays/favorite-genres.py"
     ```
+
+<a id="first-unique-character"></a>
 
 ??? example "First Unique Character"
     ```python
     --8<-- "algorithms/strings-arrays/first-unique-character.py"
     ```
 
+<a id="integer-array-sum-to-zero"></a>
+
 ??? example "Integer Array Sum to Zero"
     ```python
     --8<-- "algorithms/strings-arrays/integer-array-sum-to-zero.py"
     ```
+
+<a id="integer-to-roman"></a>
 
 ??? example "Integer to Roman"
     ```python
     --8<-- "algorithms/strings-arrays/integer-to-roman.py"
     ```
 
+<a id="isomorphic-strings"></a>
+
 ??? example "Isomorphic Strings"
     ```python
     --8<-- "algorithms/strings-arrays/isomorphic-strings.py"
     ```
+
+<a id="lexicographically-smallest-string"></a>
 
 ??? example "Lexicographically Smallest String"
     ```python
     --8<-- "algorithms/strings-arrays/lexicographically-smallest-string.py"
     ```
 
+<a id="longest-palindromic-substring"></a>
+
 ??? example "Longest Palindromic Substring"
     ```python
     --8<-- "algorithms/strings-arrays/longest-palindromic-substring.py"
     ```
+
+<a id="longest-semi-alternating-substring"></a>
 
 ??? example "Longest Semi Alternating Substring"
     ```python
     --8<-- "algorithms/strings-arrays/longest-semi-alternating-substring.py"
     ```
 
+<a id="longest-string-without-3-identical"></a>
+
 ??? example "Longest String Without 3 Identical"
     ```python
     --8<-- "algorithms/strings-arrays/longest-string-without-3-identical.py"
     ```
+
+<a id="longest-substring-without-3-chars"></a>
 
 ??? example "Longest Substring Without 3 Chars"
     ```python
     --8<-- "algorithms/strings-arrays/longest-substring-without-3-chars.py"
     ```
 
+<a id="maximum-subarray"></a>
+
 ??? example "Maximum Subarray"
     ```python
     --8<-- "algorithms/strings-arrays/maximum_subarray.py"
     ```
+
+<a id="missing-number"></a>
 
 ??? example "Missing Number"
     ```python
     --8<-- "algorithms/strings-arrays/missing-number.py"
     ```
 
+<a id="most-common-word"></a>
+
 ??? example "Most Common Word"
     ```python
     --8<-- "algorithms/strings-arrays/most-common-word.py"
     ```
+
+<a id="most-common-words"></a>
 
 ??? example "Most Common Words"
     ```python
     --8<-- "algorithms/strings-arrays/most-common-words.py"
     ```
 
+<a id="nums-max-digit-sum"></a>
+
 ??? example "Nums Max Digit Sum"
     ```python
     --8<-- "algorithms/strings-arrays/nums-max-digit-sum.py"
     ```
+
+<a id="optimal-utilization"></a>
 
 ??? example "Optimal Utilization"
     ```python
     --8<-- "algorithms/strings-arrays/optimal-utilization.py"
     ```
 
+<a id="optimum-utilization-dups"></a>
+
 ??? example "Optimum Utilization Dups"
     ```python
     --8<-- "algorithms/strings-arrays/optimum-utilization-dups.py"
     ```
+
+<a id="product-array-except-self"></a>
 
 ??? example "Product Array Except Self"
     ```python
     --8<-- "algorithms/strings-arrays/product-array-except-self.py"
     ```
 
+<a id="product-suggestions"></a>
+
 ??? example "Product Suggestions"
     ```python
     --8<-- "algorithms/strings-arrays/product-suggestions.py"
     ```
+
+<a id="red-white-swap"></a>
 
 ??? example "Red White Swap"
     ```python
     --8<-- "algorithms/strings-arrays/red-white-swap.py"
     ```
 
+<a id="reorder-log"></a>
+
 ??? example "Reorder Log"
     ```python
     --8<-- "algorithms/strings-arrays/reorder-log.py"
     ```
+
+<a id="string-without-3-identical"></a>
 
 ??? example "String Without 3 Identical"
     ```python
     --8<-- "algorithms/strings-arrays/string-without-3-identical.py"
     ```
 
+<a id="top-n-words"></a>
+
 ??? example "Top N Words"
     ```python
     --8<-- "algorithms/strings-arrays/top-n-words.py"
     ```
+
+<a id="word-pattern"></a>
 
 ??? example "Word Pattern"
     ```python
     --8<-- "algorithms/strings-arrays/word-pattern.py"
     ```
 
-## 2 D (6)
+## 2 D (6) {#2-d}
+
+<a id="diagonal-order"></a>
 
 ??? example "Diagonal Order"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/diagonal-order.py"
     ```
 
+<a id="game-of-life"></a>
+
 ??? example "Game of Life"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/game-of-life.py"
     ```
+
+<a id="rotate-image"></a>
 
 ??? example "Rotate Image"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/rotate-image.py"
     ```
 
+<a id="search-2d-matrix"></a>
+
 ??? example "Search 2D Matrix"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/search-2D-matrix.py"
     ```
+
+<a id="spiral-matrix"></a>
 
 ??? example "Spiral Matrix"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/spiral-matrix.py"
     ```
 
+<a id="spiral-matrix-ii"></a>
+
 ??? example "Spiral Matrix II"
     ```python
     --8<-- "algorithms/strings-arrays/2-d/spiral-matrix-ii.py"
     ```
 
-## Cyclic Sort (5)
+## Cyclic Sort (5) {#cyclic-sort}
+
+<a id="cyclic-sort-cyclic-sort"></a>
 
 ??? example "Cyclic Sort"
     ```python
     --8<-- "algorithms/strings-arrays/cyclic-sort/cyclic-sort.py"
     ```
 
+<a id="duplicate-number"></a>
+
 ??? example "Duplicate Number"
     ```python
     --8<-- "algorithms/strings-arrays/cyclic-sort/duplicate-number.py"
     ```
+
+<a id="find-all-duplicates"></a>
 
 ??? example "Find All Duplicates"
     ```python
     --8<-- "algorithms/strings-arrays/cyclic-sort/find-all-duplicates.py"
     ```
 
+<a id="missing-numbers"></a>
+
 ??? example "Missing Numbers"
     ```python
     --8<-- "algorithms/strings-arrays/cyclic-sort/missing-numbers.py"
     ```
+
+<a id="numbers-disappeared-in-array"></a>
 
 ??? example "Numbers Disappeared in Array"
     ```python
     --8<-- "algorithms/strings-arrays/cyclic-sort/numbers-disappeared-in-array.py"
     ```
 
-## Hashmap (1)
+## Hashmap (1) {#hashmap}
+
+<a id="two-sum"></a>
 
 ??? example "Two Sum · Easy · solved 2026-12-02"
     [Problem on LeetCode](https://leetcode.com/problems/two-sum/)
@@ -203,126 +275,172 @@
     --8<-- "algorithms/strings-arrays/hashmap/two-sum.py"
     ```
 
-## Misc (21)
+## Misc (21) {#misc}
+
+<a id="add-binary"></a>
 
 ??? example "Add Binary"
     ```python
     --8<-- "algorithms/strings-arrays/misc/add-binary.py"
     ```
 
+<a id="add-strings"></a>
+
 ??? example "Add Strings"
     ```python
     --8<-- "algorithms/strings-arrays/misc/add-strings.py"
     ```
+
+<a id="array-partition-i"></a>
 
 ??? example "Array Partition I"
     ```python
     --8<-- "algorithms/strings-arrays/misc/array-partition-i.py"
     ```
 
+<a id="atoi"></a>
+
 ??? example "Atoi"
     ```python
     --8<-- "algorithms/strings-arrays/misc/atoi.py"
     ```
+
+<a id="best-time-to-buy-sell-ii"></a>
 
 ??? example "Best Time to Buy Sell II"
     ```python
     --8<-- "algorithms/strings-arrays/misc/best-time-to-buy-sell-ii.py"
     ```
 
+<a id="buy-sell-stock"></a>
+
 ??? example "Buy Sell Stock"
     ```python
     --8<-- "algorithms/strings-arrays/misc/buy-sell-stock.py"
     ```
+
+<a id="compare-versions"></a>
 
 ??? example "Compare Versions"
     ```python
     --8<-- "algorithms/strings-arrays/misc/compare-versions.py"
     ```
 
+<a id="contiguous-array"></a>
+
 ??? example "Contiguous Array"
     ```python
     --8<-- "algorithms/strings-arrays/misc/contiguous-array.py"
     ```
+
+<a id="convert-base-epi"></a>
 
 ??? example "Convert Base Epi"
     ```python
     --8<-- "algorithms/strings-arrays/misc/convert-base-epi.py"
     ```
 
+<a id="find-pair-with-given-sum"></a>
+
 ??? example "Find Pair With Given Sum"
     ```python
     --8<-- "algorithms/strings-arrays/misc/find-pair-with-given-sum.py"
     ```
+
+<a id="group-anagrams"></a>
 
 ??? example "Group Anagrams"
     ```python
     --8<-- "algorithms/strings-arrays/misc/group-anagrams.py"
     ```
 
+<a id="multiply-strings"></a>
+
 ??? example "Multiply Strings"
     ```python
     --8<-- "algorithms/strings-arrays/misc/multiply-strings.py"
     ```
+
+<a id="next-permutation"></a>
 
 ??? example "Next Permutation"
     ```python
     --8<-- "algorithms/strings-arrays/misc/next-permutation.py"
     ```
 
+<a id="permute-elements-of-array"></a>
+
 ??? example "Permute Elements of Array"
     ```python
     --8<-- "algorithms/strings-arrays/misc/permute-elements-of-array.py"
     ```
+
+<a id="plus-one"></a>
 
 ??? example "Plus One"
     ```python
     --8<-- "algorithms/strings-arrays/misc/plus-one.py"
     ```
 
+<a id="roman-to-integer"></a>
+
 ??? example "Roman to Integer"
     ```python
     --8<-- "algorithms/strings-arrays/misc/roman-to-integer.py"
     ```
+
+<a id="rotate-matrix"></a>
 
 ??? example "Rotate Matrix"
     ```python
     --8<-- "algorithms/strings-arrays/misc/rotate-matrix.py"
     ```
 
+<a id="subarray-sum-k"></a>
+
 ??? example "Subarray Sum K"
     ```python
     --8<-- "algorithms/strings-arrays/misc/subarray-sum-k.py"
     ```
+
+<a id="trapping-rain-water"></a>
 
 ??? example "Trapping Rain Water"
     ```python
     --8<-- "algorithms/strings-arrays/misc/trapping-rain-water.py"
     ```
 
+<a id="valid-soduku"></a>
+
 ??? example "Valid Soduku"
     ```python
     --8<-- "algorithms/strings-arrays/misc/valid-soduku.py"
     ```
+
+<a id="wiggle-sort"></a>
 
 ??? example "Wiggle Sort"
     ```python
     --8<-- "algorithms/strings-arrays/misc/wiggle-sort.py"
     ```
 
-## Pattern Matching Algorithms (2)
+## Pattern Matching Algorithms (2) {#pattern-matching-algorithms}
+
+<a id="kmp"></a>
 
 ??? example "Kmp"
     ```python
     --8<-- "algorithms/strings-arrays/pattern-matching-algorithms/kmp.py"
     ```
 
+<a id="rabin-karp"></a>
+
 ??? example "Rabin Karp"
     ```python
     --8<-- "algorithms/strings-arrays/pattern-matching-algorithms/rabin-karp.py"
     ```
 
-## Primitive Types (3)
+## Primitive Types (3) {#primitive-types}
 
 #### Flip Bits
 To flip all bits, XOR with 1<<(size of num)  
@@ -356,79 +474,107 @@ def swapBits(x, i, j):
 
 https://catonmat.net/low-level-bit-hacks
 
+<a id="closest-integer-same-weight"></a>
+
 ??? example "Closest Integer Same Weight"
     ```python
     --8<-- "algorithms/strings-arrays/primitive-types/closest-integer-same-weight.py"
     ```
+
+<a id="num-1-bits"></a>
 
 ??? example "Num 1 Bits"
     ```python
     --8<-- "algorithms/strings-arrays/primitive-types/num-1-bits.py"
     ```
 
+<a id="reverse-bits"></a>
+
 ??? example "Reverse Bits"
     ```python
     --8<-- "algorithms/strings-arrays/primitive-types/reverse-bits.py"
     ```
 
-## Sliding Window (11)
+## Sliding Window (11) {#sliding-window}
+
+<a id="find-all-anagrams-in-string"></a>
 
 ??? example "Find All Anagrams in String"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/find-all-anagrams-in-string.py"
     ```
 
+<a id="fruits-into-baskets"></a>
+
 ??? example "Fruits Into Baskets"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/fruits-into-baskets.py"
     ```
+
+<a id="longest-repeating-with-character-replacement"></a>
 
 ??? example "Longest Repeating With Character Replacement"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/longest-repeating-with-character-replacement.py"
     ```
 
+<a id="longest-subarray-with-ones-after-replacement"></a>
+
 ??? example "Longest Subarray With Ones After Replacement"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/longest-subarray-with-ones-after-replacement.py"
     ```
+
+<a id="longest-substring-with-atmost-2-distinct-chars"></a>
 
 ??? example "Longest Substring With Atmost 2 Distinct Chars"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/longest-substring-with-atmost-2-distinct-chars.py"
     ```
 
+<a id="longest-substring-without-repeating"></a>
+
 ??? example "Longest Substring Without Repeating"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/longest-substring-without-repeating.py"
     ```
+
+<a id="longest-substring-without-repeating-chars"></a>
 
 ??? example "Longest Substring Without Repeating Chars"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/longest-substring-without-repeating-chars.py"
     ```
 
+<a id="maxsum-subarray-k"></a>
+
 ??? example "Maxsum Subarray K"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/maxsum-subarray-k.py"
     ```
+
+<a id="minimum-window-substring"></a>
 
 ??? example "Minimum Window Substring"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/minimum-window-substring.py"
     ```
 
+<a id="permutations-in-a-string"></a>
+
 ??? example "Permutations in a String"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/permutations-in-a-string.py"
     ```
+
+<a id="substring-with-concatenation-of-words"></a>
 
 ??? example "Substring With Concatenation of Words"
     ```python
     --8<-- "algorithms/strings-arrays/sliding-window/substring-with-concatenation-of-words.py"
     ```
 
-## Two Pointer (23)
+## Two Pointer (23) {#two-pointer}
 
 ### 2Sum, 3Sum, 4Sum
 ```python
@@ -472,115 +618,161 @@ def threeSum(self, nums):
     return triplets
 ```
 
+<a id="3sumclosest"></a>
+
 ??? example "3SumClosest"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/3SumClosest.py"
     ```
+
+<a id="3sumsmaller"></a>
 
 ??? example "3SumSmaller"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/3SumSmaller.py"
     ```
 
+<a id="3sum"></a>
+
 ??? example "3sum"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/3sum.py"
     ```
+
+<a id="4sum"></a>
 
 ??? example "4Sum"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/4Sum.py"
     ```
 
+<a id="backspace-string-compare"></a>
+
 ??? example "Backspace String Compare"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/backspace-string-compare.py"
     ```
+
+<a id="container-max-water"></a>
 
 ??? example "Container Max Water"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/container-max-water.py"
     ```
 
+<a id="count-and-say"></a>
+
 ??? example "Count and Say"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/count-and-say.py"
     ```
+
+<a id="dnf"></a>
 
 ??? example "Dnf"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/dnf.py"
     ```
 
+<a id="find-and-replace-epi"></a>
+
 ??? example "Find and Replace Epi"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/find-and-replace-epi.py"
     ```
+
+<a id="is-subsequence"></a>
 
 ??? example "Is Subsequence"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/is-subsequence.py"
     ```
 
+<a id="two-pointer-multiply-strings"></a>
+
 ??? example "Multiply Strings"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/multiply-strings.py"
     ```
+
+<a id="one-edit-distance"></a>
 
 ??? example "One Edit Distance"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/one-edit-distance.py"
     ```
 
+<a id="pair-with-given-sum"></a>
+
 ??? example "Pair With Given Sum"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/pair-with-given-sum.py"
     ```
+
+<a id="remove-duplicates-sorted-array"></a>
 
 ??? example "Remove Duplicates Sorted Array"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/remove-duplicates-sorted-array.py"
     ```
 
+<a id="reverse-words-in-string"></a>
+
 ??? example "Reverse Words in String"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/reverse-words-in-string.py"
     ```
+
+<a id="shortest-unsorted-array"></a>
 
 ??? example "Shortest Unsorted Array"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/shortest-unsorted-array.py"
     ```
 
+<a id="sort-colors"></a>
+
 ??? example "Sort Colors"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/sort-colors.py"
     ```
+
+<a id="squares-of-sorted-array"></a>
 
 ??? example "Squares of Sorted Array"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/squares-of-sorted-array.py"
     ```
 
+<a id="subarray-product-less-than-k"></a>
+
 ??? example "Subarray Product Less Than K"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/subarray-product-less-than-k.py"
     ```
+
+<a id="two-pointer-two-sum"></a>
 
 ??? example "Two Sum"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/two-sum.py"
     ```
 
+<a id="two-sum-less-k"></a>
+
 ??? example "Two Sum Less K"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/two-sum-less-K.py"
     ```
 
+<a id="two-sum-unique"></a>
+
 ??? example "Two Sum Unique"
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/two-sum-unique.py"
     ```
+
+<a id="valid-palindrome"></a>
 
 ??? example "Valid Palindrome"
     ```python

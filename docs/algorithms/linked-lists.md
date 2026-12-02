@@ -3,15 +3,21 @@
 
 14 problems.
 
+<a id="deep-copy-ll-random-pointer"></a>
+
 ??? example "Deep Copy LL Random Pointer"
     ```python
     --8<-- "algorithms/linked-lists/deep-copy-ll-random-pointer.py"
     ```
 
+<a id="intersection-linked-lists"></a>
+
 ??? example "Intersection Linked Lists"
     ```python
     --8<-- "algorithms/linked-lists/intersection-linked-lists.py"
     ```
+
+<a id="linked-list-cycle"></a>
 
 ??? example "Linked List Cycle · Easy · solved 2024-07-16"
     [Problem on LeetCode](https://leetcode.com/problems/linked-list-cycle/)
@@ -33,55 +39,77 @@
     --8<-- "algorithms/linked-lists/linked-list-cycle.py"
     ```
 
+<a id="linked-list-cycle-start"></a>
+
 ??? example "Linked List Cycle Start"
     ```python
     --8<-- "algorithms/linked-lists/linked-list-cycle-start.py"
     ```
+
+<a id="linked-list-palindrome"></a>
 
 ??? example "Linked List Palindrome"
     ```python
     --8<-- "algorithms/linked-lists/linked-list-palindrome.py"
     ```
 
+<a id="merge-two-sorted-lists"></a>
+
 ??? example "Merge Two Sorted Lists"
     ```python
     --8<-- "algorithms/linked-lists/merge-two-sorted-lists.py"
     ```
+
+<a id="merge-k-sorted-lists"></a>
 
 ??? example "Merge K Sorted Lists"
     ```python
     --8<-- "algorithms/linked-lists/merge_k_sorted_lists.py"
     ```
 
+<a id="middle-of-linkedlist"></a>
+
 ??? example "Middle of Linkedlist"
     ```python
     --8<-- "algorithms/linked-lists/middle-of-linkedlist.py"
     ```
+
+<a id="odd-even"></a>
 
 ??? example "Odd Even"
     ```python
     --8<-- "algorithms/linked-lists/odd-even.py"
     ```
 
+<a id="remove-dups-from-list-ii"></a>
+
 ??? example "Remove Dups From List II"
     ```python
     --8<-- "algorithms/linked-lists/remove-dups-from-list-ii.py"
     ```
+
+<a id="remove-dups-sorted-list"></a>
 
 ??? example "Remove Dups Sorted List"
     ```python
     --8<-- "algorithms/linked-lists/remove-dups-sorted-list.py"
     ```
 
+<a id="remove-elements"></a>
+
 ??? example "Remove Elements"
     ```python
     --8<-- "algorithms/linked-lists/remove-elements.py"
     ```
 
+<a id="reorder-list"></a>
+
 ??? example "Reorder List"
     ```python
     --8<-- "algorithms/linked-lists/reorder-list.py"
     ```
+
+<a id="reverse-linked-list-ii"></a>
 
 ??? example "Reverse Linked List II"
     ```python

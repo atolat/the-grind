@@ -3,7 +3,7 @@
 
 36 problems.
 
-## BFS DFS (23)
+## BFS DFS (23) {#bfs-dfs}
 
 - The sum of degrees of all vertices in an undireccted graph = 2*|Edges|
 - The sum of in-degrees + out-degrees in a directed graph = |Edges|
@@ -127,151 +127,207 @@ def getNeighbors(r, c, ROW, COLUMN):
             yield nr, nc
 ```
 
+<a id="01-matrix"></a>
+
 ??? example "01 Matrix"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/01-matrix.py"
     ```
+
+<a id="clone-graph"></a>
 
 ??? example "Clone Graph"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/clone-graph.py"
     ```
 
+<a id="connected-components"></a>
+
 ??? example "Connected Components"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/connected-components.py"
     ```
+
+<a id="critical-connections"></a>
 
 ??? example "Critical Connections"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/critical-connections.py"
     ```
 
+<a id="critical-routers"></a>
+
 ??? example "Critical Routers"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/critical-routers.py"
     ```
+
+<a id="flood-fill"></a>
 
 ??? example "Flood Fill"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/flood-fill.py"
     ```
 
+<a id="graph-valid-tree"></a>
+
 ??? example "Graph Valid Tree"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/graph-valid-tree.py"
     ```
+
+<a id="is-graph-bipartite"></a>
 
 ??? example "Is Graph Bipartite"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/is-graph-bipartite.py"
     ```
 
+<a id="knights-tour"></a>
+
 ??? example "Knights Tour"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/knights-tour.py"
     ```
+
+<a id="minesweeper"></a>
 
 ??? example "Minesweeper"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/minesweeper.py"
     ```
 
+<a id="no-of-islands"></a>
+
 ??? example "No of Islands"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/no-of-islands.py"
     ```
+
+<a id="number-of-clusters"></a>
 
 ??? example "Number of Clusters"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/number-of-clusters.py"
     ```
 
+<a id="possible-bipartition"></a>
+
 ??? example "Possible Bipartition"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/possible-bipartition.py"
     ```
+
+<a id="remove-invalid-parenthesis"></a>
 
 ??? example "Remove Invalid Parenthesis"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/remove-invalid-parenthesis.py"
     ```
 
+<a id="rotting-oranges"></a>
+
 ??? example "Rotting Oranges"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/rotting-oranges.py"
     ```
+
+<a id="snakes-and-ladders-alternate"></a>
 
 ??? example "Snakes and Ladders Alternate"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/snakes-and-ladders-alternate.py"
     ```
 
+<a id="treasure-island"></a>
+
 ??? example "Treasure Island"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/treasure-island.py"
     ```
+
+<a id="treasure-islands-ii"></a>
 
 ??? example "Treasure Islands II"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/treasure-islands-II.py"
     ```
 
+<a id="walls-and-gates"></a>
+
 ??? example "Walls and Gates"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/walls-and-gates.py"
     ```
+
+<a id="word-ladder"></a>
 
 ??? example "Word Ladder"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/word-ladder.py"
     ```
 
+<a id="word-ladder-ii"></a>
+
 ??? example "Word Ladder II"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/word-ladder-ii.py"
     ```
+
+<a id="zombie-clusters"></a>
 
 ??? example "Zombie Clusters"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/zombie-clusters.py"
     ```
 
+<a id="zombies-in-a-matrix"></a>
+
 ??? example "Zombies in a Matrix"
     ```python
     --8<-- "algorithms/graphs/bfs-dfs/zombies-in-a-matrix.py"
     ```
 
-## Minimum Spanning Tree (3)
+## Minimum Spanning Tree (3) {#minimum-spanning-tree}
+
+<a id="kruskal"></a>
 
 ??? example "Kruskal"
     ```python
     --8<-- "algorithms/graphs/minimum-spanning-tree/kruskal.py"
     ```
 
+<a id="min-cost-to-connect-cities"></a>
+
 ??? example "Min Cost to Connect Cities"
     ```python
     --8<-- "algorithms/graphs/minimum-spanning-tree/min-cost-to-connect-cities.py"
     ```
+
+<a id="prims"></a>
 
 ??? example "Prims"
     ```python
     --8<-- "algorithms/graphs/minimum-spanning-tree/prims.py"
     ```
 
-## Shortest Path (2)
+## Shortest Path (2) {#shortest-path}
+
+<a id="dijkstras"></a>
 
 ??? example "Dijkstras"
     ```python
     --8<-- "algorithms/graphs/shortest-path/dijkstras.py"
     ```
 
+<a id="network-delay-time"></a>
+
 ??? example "Network Delay Time"
     ```python
     --8<-- "algorithms/graphs/shortest-path/network-delay-time.py"
     ```
 
-## Topological Sort (2)
+## Topological Sort (2) {#topological-sort}
 
 ### Using Arrival/Departure Time
 ```python
@@ -342,44 +398,60 @@ def topological_sort(vertices, edges):
   return sortedOrder
 ```
 
+<a id="course-schedule-i"></a>
+
 ??? example "Course Schedule I"
     ```python
     --8<-- "algorithms/graphs/topological-sort/course-schedule-I.py"
     ```
+
+<a id="course-schedule-ii"></a>
 
 ??? example "Course Schedule II"
     ```python
     --8<-- "algorithms/graphs/topological-sort/course-schedule-II.py"
     ```
 
-## Unionfind (6)
+## Unionfind (6) {#unionfind}
 
 
+
+<a id="unionfind-connected-components"></a>
 
 ??? example "Connected Components"
     ```python
     --8<-- "algorithms/graphs/unionfind/connected-components.py"
     ```
 
+<a id="earliest-time-everyone-became-friends"></a>
+
 ??? example "Earliest Time Everyone Became Friends"
     ```python
     --8<-- "algorithms/graphs/unionfind/earliest-time-everyone-became-friends.py"
     ```
+
+<a id="quick-find"></a>
 
 ??? example "Quick Find"
     ```python
     --8<-- "algorithms/graphs/unionfind/quick-find.py"
     ```
 
+<a id="quick-union"></a>
+
 ??? example "Quick Union"
     ```python
     --8<-- "algorithms/graphs/unionfind/quick-union.py"
     ```
 
+<a id="weighted-quick-union"></a>
+
 ??? example "Weighted Quick Union"
     ```python
     --8<-- "algorithms/graphs/unionfind/weighted-quick-union.py"
     ```
+
+<a id="weighted-uf-path-compression"></a>
 
 ??? example "Weighted Uf Path Compression"
     ```python

@@ -111,6 +111,8 @@ it clarifies the idea.
 - Use existing topic/pattern folders; create a new pattern folder only when none fits.
 - Only Arpan's own code goes in `.py` files. Never commit a solution he didn't write;
   reference/pre-solved answers stay out of this repo.
+- Link to a problem with the URL from `python3 tools/algo_site.py --url algorithms/<topic>/<pattern>/<slug>.py`
+  (one page per topic, stable `#anchor` per problem; there are no per-pattern pages).
 - After adding or moving problems, run `python3 tools/algo_site.py` and commit its output
   (`docs/algorithms/`, the Algorithms block of `mkdocs.yml`). Don't edit those by hand.
 - Sources: LeetHub pushes raw submissions to the private `atolat/leethub-test` repo; Sensei

@@ -3,107 +3,149 @@
 
 21 problems.
 
+<a id="frequency-sort"></a>
+
 ??? example "Frequency Sort"
     ```python
     --8<-- "algorithms/sorting/frequency-sort.py"
     ```
+
+<a id="group-even-odd"></a>
 
 ??? example "Group Even Odd"
     ```python
     --8<-- "algorithms/sorting/group_even_odd.py"
     ```
 
+<a id="intersection2arrays"></a>
+
 ??? example "Intersection2arrays"
     ```python
     --8<-- "algorithms/sorting/intersection2arrays.py"
     ```
+
+<a id="k-closest"></a>
 
 ??? example "K Closest"
     ```python
     --8<-- "algorithms/sorting/k-closest.py"
     ```
 
+<a id="kthlargest"></a>
+
 ??? example "Kthlargest"
     ```python
     --8<-- "algorithms/sorting/kthlargest.py"
     ```
+
+<a id="lexicographical-order"></a>
 
 ??? example "Lexicographical Order"
     ```python
     --8<-- "algorithms/sorting/lexicographical_order.py"
     ```
 
+<a id="median-2-sorted-arrays"></a>
+
 ??? example "Median 2 Sorted Arrays"
     ```python
     --8<-- "algorithms/sorting/median-2-sorted-arrays.py"
     ```
+
+<a id="merge2arrays"></a>
 
 ??? example "Merge2arrays"
     ```python
     --8<-- "algorithms/sorting/merge2arrays.py"
     ```
 
+<a id="merge3arrays"></a>
+
 ??? example "Merge3arrays"
     ```python
     --8<-- "algorithms/sorting/merge3arrays.py"
     ```
+
+<a id="sort-characters"></a>
 
 ??? example "Sort Characters"
     ```python
     --8<-- "algorithms/sorting/sort_characters.py"
     ```
 
+<a id="streaming-median"></a>
+
 ??? example "Streaming Median"
     ```python
     --8<-- "algorithms/sorting/streaming_median.py"
     ```
+
+<a id="top-k-frequent"></a>
 
 ??? example "Top K Frequent"
     ```python
     --8<-- "algorithms/sorting/top-k-frequent.py"
     ```
 
+<a id="topk-unknown-size"></a>
+
 ??? example "TopK Unknown Size"
     ```python
     --8<-- "algorithms/sorting/topK_unknown_size.py"
     ```
+
+<a id="two-sum"></a>
 
 ??? example "Two Sum"
     ```python
     --8<-- "algorithms/sorting/two_sum.py"
     ```
 
-## Algorithms (7)
+## Algorithms (7) {#algorithms}
+
+<a id="bubble-sort"></a>
 
 ??? example "Bubble Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/bubble_sort.py"
     ```
 
+<a id="count-sort"></a>
+
 ??? example "Count Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/count-sort.py"
     ```
+
+<a id="heap-sort"></a>
 
 ??? example "Heap Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/heap_sort.py"
     ```
 
+<a id="insertion-sort"></a>
+
 ??? example "Insertion Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/insertion_sort.py"
     ```
+
+<a id="merge-sort"></a>
 
 ??? example "Merge Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/merge_sort.py"
     ```
 
+<a id="quick-sort"></a>
+
 ??? example "Quick Sort"
     ```python
     --8<-- "algorithms/sorting/algorithms/quick_sort.py"
     ```
+
+<a id="selection-sort"></a>
 
 ??? example "Selection Sort"
     ```python
