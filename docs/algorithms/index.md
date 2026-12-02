@@ -19,3 +19,9 @@
 | [Concurrency](multithreading.md) | 6 |
 | [Ad Hoc](ad-hoc.md) | 9 |
 | [Stanford Algorithms](stanford-algorithms.md) | 3 |
+
+## Recent
+
+| Solved | Problem | Status |
+|---|---|---|
+| 2026-12-02 | [Linked List Cycle](linked-lists.md) | solved |

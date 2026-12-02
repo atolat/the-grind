@@ -303,38 +303,6 @@
 
 ## Primitive Types (4)
 
-#### Flip Bits
-To flip all bits, XOR with 1<<(size of num)  
-To flip certain bits - use a bitmask and XOR   
-Flip first and last bit in a 5 bit number  
-```python
-num ^ (1 << 5 | 1)
-```
-
-#### Get and Set Bits
-```python
-def getBit(i, num):
-    return num >> i & 1
-
-def setBit(i, val, num):
-    if val == 1:
-        return (1 << i) | n
-    else:
-        return ~(1 << i) & n
-```
-
-#### Swap Bits
-```python
-def swapBits(x, i, j):
-    # Extract i-th and j-th bit and see if they differ
-    if (x >> i) & 1 != (x >> j) & 1:
-        bit_mask = (1 >> i) | (i >> j)
-        x ^= bit_mask
-    return x
-```
-
-https://catonmat.net/low-level-bit-hacks
-
 ??? example "Closest Integer Same Weight"
     ```python
     --8<-- "algorithms/strings-arrays/primitive-types/closest-integer-same-weight.py"
@@ -443,48 +411,6 @@ https://catonmat.net/low-level-bit-hacks
     ```
 
 ## Two Pointer (24)
-
-### 2Sum, 3Sum, 4Sum
-```python
-def threeSum(self, nums):            
-    def findPairs(nums, first, target):
-        """
-        This function will find three numbers that add up to the target
-        nums - sorted array
-        first - index of the first number 
-        target - 3 nums should add up to this number
-        """
-        start = first + 1
-        end = len(nums) - 1
-        
-        while start < end:
-            current_sum = nums[start] + nums[end] + nums[first]
-            
-            if current_sum == target:
-                triplets.append([nums[first], nums[start], nums[end]])
-                start += 1
-                end -= 1
-                # Remember to add these checks to avoid duplicates
-                # Keep incrementing start or decrementing end till 
-                # there are no duplicates
-                while start < end and nums[start] == nums[start-1]:
-                    start += 1
-                while start < end and nums[end] == nums[end+1]:
-                    end -= 1
-            elif current_sum < target:
-                start += 1
-            else:
-                end -= 1
-                
-    nums.sort()
-    triplets = []
-    for i in range(len(nums)):
-        if i > 0 and nums[i] == nums[i-1]:
-            continue
-        findPairs(nums, i, 0)
-        
-    return triplets
-```
 
 ??? example "3SumClosest"
     ```python
