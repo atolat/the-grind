@@ -1,0 +1,47 @@
+class MyQueue:
+
+    def __init__(self):
+        self.in_stack = []
+        self.out_stack = []
+
+    def push(self, x: int) -> None:
+        # Push only on the in_stack
+        self.in_stack.append(x)
+
+    def pop(self) -> int:
+        # We need access to the last element of the in_stack
+        # Use the out_stack as a buffer to flush out elements from the in_stack
+        while len(self.in_stack) > 1:
+            self.out_stack.append(self.in_stack.pop())
+        # Only one element left
+        popped = self.in_stack.pop() if len(self.in_stack) == 1 else None
+        # Re-fill in_stack
+        while self.out_stack:
+           self.in_stack.append(self.out_stack.pop())
+        return popped
+        
+
+    def peek(self) -> int:
+        # We need access to the last element of the in_stack
+        # Use the out_stack as a buffer to flush out elements from the in_stack
+        while len(self.in_stack) > 1:
+            self.out_stack.append(self.in_stack.pop())
+        # Only one element left
+        popped = self.in_stack[-1]
+        # Re-fill in_stack
+        while self.out_stack:
+           self.in_stack.append(self.out_stack.pop())
+        return popped
+        
+
+    def empty(self) -> bool:
+        return len(self.in_stack) == 0 and len(self.out_stack) == 0
+        
+
+
+# Your MyQueue object will be instantiated and called as such:
+# obj = MyQueue()
+# obj.push(x)
+# param_2 = obj.pop()
+# param_3 = obj.peek()
+# param_4 = obj.empty()
