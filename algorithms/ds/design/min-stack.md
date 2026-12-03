@@ -13,8 +13,11 @@ value in `stack[0..i]`. Because a minimum is pushed on *every* operation
 (not only when it changes), the two stacks stay the same height and `pop`
 just pops both. `getMin` is `mins[-1]`.
 
-A `float('inf')` sentinel sits at the bottom of `mins` so `push` never has
-to check for an empty stack.
+The original used a `float('inf')` sentinel at the bottom of `mins` to
+avoid an emptiness check in `push`. It works, but it makes `mins` a list
+of `int | float` and `getMin` then returns a `float` from a method
+annotated `-> int` (Pyright flags it). A plain `if self.mins` check costs
+one comparison and keeps the types honest.
 
 ## Complexity
 
@@ -27,11 +30,12 @@ None algorithmically — correct and O(1) first try, ~10 min.
 
 Structure needed cleaning: the original packed both stacks into a single
 list (`self.min_stack = [[...], [...]]`) addressed by index 0 and 1, with
-the container named after only one of its two halves. Also carried a
+the container named after only one of its two halves. It also carried a
 sentinel on the *values* stack, which nothing reads, and that forced
 `!= float('inf')` guards in `top`/`getMin` returning `None` from methods
-annotated `-> int`. Now two named attributes, sentinel only where it earns
-its keep, and the `if/else` in push collapsed to `min(...)`.
+annotated `-> int`. Now two named attributes, no sentinels, a redundant
+double-length guard in `pop` removed, and the `if/else` in push collapsed
+to `min(...)`.
 
 ## Hints used
 
