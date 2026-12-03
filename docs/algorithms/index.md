@@ -24,6 +24,7 @@
 
 | Solved | Problem | Status |
 |---|---|---|
+| 2026-12-03 | [Search in Array Unknown Size](searching.md) | solved |
 | 2026-12-03 | [Min Stack](ds.md) | solved |
 | 2026-12-03 | [Implement Queue Using Stacks](stacks-queues.md) | solved |
 | 2026-12-02 | [Two Sum](strings-arrays.md) | solved |
