@@ -24,6 +24,7 @@
 
 | Solved | Problem | Status |
 |---|---|---|
+| 2026-12-04 | [Min in Rotated Sorted Array](searching.md) | solved |
 | 2026-12-04 | [First and Last Position](searching.md) | solved |
 | 2026-12-03 | [Search in Array Unknown Size](searching.md) | solved |
 | 2026-12-03 | [Min Stack](ds.md) | solved |
