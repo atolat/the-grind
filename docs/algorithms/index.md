@@ -26,6 +26,7 @@
 |---|---|---|
 | 2026-12-08 | [Isomorphic Strings](strings-arrays.md) | solved |
 | 2026-12-08 | [3sum](strings-arrays.md) | solved |
+| 2026-12-08 | [3SumClosest](strings-arrays.md) | solved |
 | 2026-12-07 | [Two Sum II Input Array Is Sorted](strings-arrays.md) | solved |
 | 2026-12-07 | [Squares of Sorted Array](strings-arrays.md) | solved |
 | 2026-12-07 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
@@ -38,4 +39,3 @@
 | 2026-12-03 | [Min Stack](ds.md) | solved |
 | 2026-12-03 | [Implement Queue Using Stacks](stacks-queues.md) | solved |
 | 2026-12-02 | [Two Sum](strings-arrays.md) | solved |
-| 2026-12-02 | [Longest Substring Without Repeating Characters](strings-arrays.md) | solved |
