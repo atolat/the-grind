@@ -1,69 +1,35 @@
-# 15. 3Sum
-# Medium
-
-# Given an array nums of n integers, are there elements a, b, c in nums such that a + b + c = 0? Find all unique triplets in the array which gives the sum of zero.
-
-# Note:
-
-# The solution set must not contain duplicate triplets.
-
-# Example:
-
-# Given array nums = [-1, 0, 1, 2, -1, -4],
-
-# A solution set is:
-# [
-#   [-1, 0, 1],
-#   [-1, -1, 2]
-# ]
-
-# Using Find Pairs Approach
- 
-class Solution(object):
-    	def threeSum(self, nums):            
-            def findPairs(nums, first, target):
-                """
-                This function will find three numbers that add up to the target
-                nums - sorted array
-                first - index of the first number 
-                target - 3 nums should add up to this number
-                """
-                start = first + 1
-                end = len(nums) - 1
-                
-                while start < end:
-                    current_sum = nums[start] + nums[end] + nums[first]
-                    
-                    if current_sum == target:
-                        triplets.append([nums[first], nums[start], nums[end]])
+class Solution:
+    def threeSum(self, nums: list[int]) -> list[list[int]]:
+        nums.sort()
+        out = []
+        def find_pairs(first, target):
+            start, end = first + 1, len(nums) - 1
+            while start < end:
+                _sum = nums[first] + nums[start] + nums[end]
+                if _sum == target:
+                    out.append([nums[first], nums[start], nums[end]])
+                    start += 1
+                    end -= 1
+                    # Skip duplicates
+                    while start < end and nums[start - 1] == nums[start]:
                         start += 1
+                    while end >= 0 and nums[end + 1] == nums[end]:
                         end -= 1
-                        # Remember to add these checks to avoid duplicates
-                        # Keep incrementing start or decrementing end till 
-                        # there are no duplicates
-                        while start < end and nums[start] == nums[start-1]:
-                            start += 1
-                        while start < end and nums[end] == nums[end+1]:
-                            end -= 1
-                    elif current_sum < target:
+                else:
+                    if _sum < target:
                         start += 1
                     else:
                         end -= 1
-                        
-            nums.sort()
-            triplets = []
-            for i in range(len(nums)):
-                if i > 0 and nums[i] == nums[i-1]:
-                    continue
-                findPairs(nums, i, 0)
-                
-            return triplets
+            
+        if not nums or len(nums) < 3:
+            return []
+        for i in range(len(nums)):
+            # Break early
+            if nums[i] > 0: # First number is greater than 0, so subsequent numbers cannot form a triplet to add up to 0 since the array is sorted
+                break
+            if i > 0 and nums[i - 1] == nums[i]:
+                continue
+            find_pairs(i, 0)
+        return out
 
-# Complexity Analysis
-# Time Complexity: O(n^2). 
-# findPairs is O(n), and we call it n times.
-# Sorting the array takes O(nlogn), so overall complexity is O(nlog n) + O(n^2)
-# This is asymptotically equivalent to O(n^2)
-
-# Space Complexity: O(logn) to O(n), depending on the implementation of the sorting algorithm. 
-# For the purpose of complexity analysis, we ignore the memory required for the output.
+            
