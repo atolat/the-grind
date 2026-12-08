@@ -773,7 +773,7 @@ def threeSum(self, nums):
 ??? example "Remove Duplicates Sorted Array · Easy · solved 2026-12-07"
     [Problem on LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 
-    **Re-solve.** Replaces the 2024 two-pointer version in this file; the newer read/write solution below is the one to study.
+    **Re-solve.** Replaces the May 2023 two-pointer version in this file; the newer k-parameterized read/write solution below is the one to study.
 
     ## Approach
 
