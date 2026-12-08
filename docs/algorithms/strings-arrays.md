@@ -814,7 +814,23 @@ def threeSum(self, nums):
 
 <a id="squares-of-sorted-array"></a>
 
-??? example "Squares of Sorted Array"
+??? example "Squares of Sorted Array · Easy · solved 2026-12-07"
+    [Problem on LeetCode](https://leetcode.com/problems/squares-of-a-sorted-array/)
+
+    **Approach**
+    Two pointers at the two ends; largest square always comes from whichever end is
+    farther from zero, so fill the result backwards. No binary search for the
+    sign boundary needed — the comparison between the two live ends does that
+    work for free.
+
+    **Complexity**
+    O(n) time, O(n) space. Meets the follow-up (square-then-sort is O(n log n)).
+
+    **Revisit**
+    Re-solved 2026-12-07; the 2023 version found the zero boundary with binary
+    search, then merged from both sides — two loops doing what one end-comparison
+    loop does.
+
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/squares-of-sorted-array.py"
     ```

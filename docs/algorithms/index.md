@@ -25,6 +25,7 @@
 | Solved | Problem | Status |
 |---|---|---|
 | 2026-12-07 | [Two Sum II Input Array Is Sorted](strings-arrays.md) | solved |
+| 2026-12-07 | [Squares of Sorted Array](strings-arrays.md) | solved |
 | 2026-12-07 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
 | 2026-12-07 | [Contains Duplicate](strings-arrays.md) | solved |
 | 2026-12-06 | [Group Anagrams](strings-arrays.md) | solved |
