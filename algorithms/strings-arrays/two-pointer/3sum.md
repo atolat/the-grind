@@ -18,6 +18,12 @@ O(n^2) time: sort O(n log n) + one O(n) two-pointer scan per first element.
 O(1) extra space (ignoring the output).
 
 ## Revisit
+**Recall: Why move both pointers after a match?** With `a` fixed and
+`a + b + c == 0`, keeping `b` and moving the right pointer inward either repeats
+`c` (same triplet) or decreases it (sum below zero). Keeping `c` and moving the
+left pointer inward either repeats `b` or increases it (sum above zero). So any
+new triplet for this `a` must change both values, and moving both pointers is safe.
+
 4Sum (LC 18) generalizes this to a nested loop over two fixed elements plus the
 two-pointer inner scan. 3Sum Closest and 3Sum Smaller are already filed here as
 near-variants.
