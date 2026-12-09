@@ -1,5 +1,3 @@
-from typing import List
-
 class Solution:
     def threeSumClosest(self, nums: List[int], target: int) -> int:
         min_diff = float('inf')
@@ -14,11 +12,11 @@ class Solution:
                 if abs(target - _sum) < min_diff:
                     min_diff = abs(target - _sum)
                     result = _sum
-                if _sum == target:
-                    start += 1
-                    end -= 1
+                # if _sum == target:
+                #     start += 1
+                #     end -= 1
                 else:
-                    if _sum < target:
+                    if _sum <= target:
                         start += 1
                     else:
                         end -= 1
