@@ -697,8 +697,10 @@ def threeSum(self, nums):
     (`start = i + 1`, `end = n - 1`) tracking the closest sum in `min_diff`.
     Movement rule: if the sum is below target, only moving `start` right can raise
     it (moving `end` left lowers it further), and symmetrically for above target —
-    so exactly one pointer moves per step and the current sum is always recorded
-    against `min_diff` before the move. No duplicate-skipping needed here: the
+    exactly one pointer moves per step (`_sum <= target → start += 1`, else
+    `end -= 1`; the early-exit `== target` branch is commented out — a 0 diff is
+    the best possible, so the record already happened) and the current sum is
+    always recorded against `min_diff` before the move. No duplicate-skipping needed here: the
     answer is the *closest sum*, not a list of triplets, so revisiting equal values
     can only repeat sums, never hide the optimum. (The prompt's "exactly one
     solution" only rules out ties at the optimum.)
@@ -708,11 +710,15 @@ def threeSum(self, nums):
     O(1) extra space besides the sort.
 
     ## Re-solve
-    2026-12-08: re-solved cold, accepted first LeetCode run (15:41 PST). The
-    2024-era version in this file had an early `return` on exact match plus
-    duplicate-`i` skipping; this version drops both and uses an explicit
-    `min_diff`/`result` tracker with the closest update happening before the
-    pointer moves.
+    2026-12-08: re-solved (the 2024-era version had an early `return` on exact
+    match plus duplicate-`i` skipping; this version drops both and uses an
+    explicit `min_diff`/`result` tracker with the closest update happening before
+    the pointer moves). Three pushes arrived that afternoon: 15:41:15 with an
+    explicit `== target` branch (both pointers move), 15:41:40 with it commented
+    out — the latter is the accepted run (submission 2212718173, accepted
+    15:41:38 PST), so the file keeps it. The 15:58:11 push (5f14884) arrived
+    truncated — the `while` body and the final return were missing — it was not a
+    valid submission and was discarded.
 
     ## Revisit
     Cold variant: add an early exit — if the global min ever reaches 0 you can
@@ -876,7 +882,32 @@ def threeSum(self, nums):
 
 <a id="sort-colors"></a>
 
-??? example "Sort Colors"
+??? example "Sort Colors · Medium · solved 2026-12-08"
+    [Problem on LeetCode](https://leetcode.com/problems/sort-colors/)
+
+    ## Approach
+    One pass, three zones, sentinel boundaries: indices `0..low` are 0s,
+    `low+1..scan-1` are 1s, `high..n-1` are 2s, with `low = -1` and `high = n`
+    initially — the zones are defined by the boundary pointers themselves, so no
+    offset bookkeeping before each swap. `0` → grow the 0-zone, swap into
+    `low + 1`, advance `scan`; `1` → advance; `2` → swap into `high - 1` and do
+    **not** advance `scan` (the element swapped in from the unscanned region is
+    still unclassified).
+
+    ## Complexity
+    O(n) time, one pass. O(1) extra space, in-place.
+
+    ## Re-solve
+    2026-12-08: re-solved (the 2023 version is on file: `i <= high` with
+    `low = 0, high = n - 1`). This version uses sentinel bounds (`low = -1`,
+    `high = n`, loop `scan < high`) instead of in-bounds pointers. Accepted
+    15:57:55 PST (submission 2212721242).
+
+    ## Revisit
+    Why is the `2` branch the only one that does not advance `scan`? Trace what
+    each swap brings into the `scan` position — the 0-swap always brings in a 1,
+    the 2-swap brings in an unclassified element.
+
     ```python
     --8<-- "algorithms/strings-arrays/two-pointer/sort-colors.py"
     ```
