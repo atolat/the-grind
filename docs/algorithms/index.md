@@ -24,6 +24,7 @@
 
 | Solved | Problem | Status |
 |---|---|---|
+| 2026-12-09 | [Backspace String Compare](strings-arrays.md) | solved |
 | 2026-12-08 | [Sort Colors](strings-arrays.md) | solved |
 | 2026-12-08 | [Isomorphic Strings](strings-arrays.md) | solved |
 | 2026-12-08 | [3sum](strings-arrays.md) | solved |
@@ -38,4 +39,3 @@
 | 2026-12-04 | [First and Last Position](searching.md) | solved |
 | 2026-12-03 | [Search in Array Unknown Size](searching.md) | solved |
 | 2026-12-03 | [Min Stack](ds.md) | solved |
-| 2026-12-03 | [Implement Queue Using Stacks](stacks-queues.md) | solved |
