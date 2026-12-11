@@ -6,7 +6,7 @@ class Solution:
         k = 1 # Max num of allowed duplicates
         write = 0
         for read in range(len(nums)):
-            if write < k or nums[read] != nums[write - k]:
+            while write < k or nums[write - k] != nums[read]:
                 nums[write] = nums[read]
                 write += 1
         return write

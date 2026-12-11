@@ -865,14 +865,14 @@ def threeSum(self, nums):
 
 <a id="remove-duplicates-sorted-array"></a>
 
-??? example "Remove Duplicates Sorted Array · Easy · solved 2026-12-07"
+??? example "Remove Duplicates Sorted Array · Easy · solved 2026-12-10"
     [Problem on LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 
-    **Re-solve.** Replaces the May 2023 two-pointer version in this file; the newer k-parameterized read/write solution below is the one to study.
+    **Re-solve (cold, no notes) — 3rd pass.** May 2023 two-pointer → Dec 7 k-parameterized `if` → Dec 10 cold recall. The k-parameterized invariant was reproduced from memory; the accepted code differs only in `if` → `while`, which is functionally identical for `k = 1`.
 
     ## Approach
 
-    Read/write pointers. `write` is where the next kept value lands; a value is kept if it is the first one (`write < k`) or different from the last kept value (`nums[write - k]`). Everything beyond `write` is ignored.
+    Read/write pointers. `write` is where the next kept value lands; a value is kept if it is the first one (`write < k`) or different from the last kept value (`nums[write - k]`). Everything beyond `write` is ignored. For `k = 1` each read writes at most once, so `if` and `while` behave identically.
 
     ## Complexity
 

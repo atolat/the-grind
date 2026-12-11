@@ -24,6 +24,7 @@
 
 | Solved | Problem | Status |
 |---|---|---|
+| 2026-12-10 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
 | 2026-12-09 | [Backspace String Compare](strings-arrays.md) | solved |
 | 2026-12-08 | [Sort Colors](strings-arrays.md) | solved |
 | 2026-12-08 | [Isomorphic Strings](strings-arrays.md) | solved |
@@ -31,7 +32,6 @@
 | 2026-12-08 | [3SumClosest](strings-arrays.md) | solved |
 | 2026-12-07 | [Two Sum II Input Array Is Sorted](strings-arrays.md) | solved |
 | 2026-12-07 | [Squares of Sorted Array](strings-arrays.md) | solved |
-| 2026-12-07 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
 | 2026-12-07 | [Contains Duplicate](strings-arrays.md) | solved |
 | 2026-12-06 | [Group Anagrams](strings-arrays.md) | solved |
 | 2026-12-06 | [Find Peak Element](searching.md) | solved |
