@@ -25,6 +25,7 @@
 | Solved | Problem | Status |
 |---|---|---|
 | 2026-12-10 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
+| 2026-12-10 | [4Sum](strings-arrays.md) | solved |
 | 2026-12-09 | [Backspace String Compare](strings-arrays.md) | solved |
 | 2026-12-08 | [Sort Colors](strings-arrays.md) | solved |
 | 2026-12-08 | [Isomorphic Strings](strings-arrays.md) | solved |
@@ -38,4 +39,3 @@
 | 2026-12-04 | [Min in Rotated Sorted Array](searching.md) | solved |
 | 2026-12-04 | [First and Last Position](searching.md) | solved |
 | 2026-12-03 | [Search in Array Unknown Size](searching.md) | solved |
-| 2026-12-03 | [Min Stack](ds.md) | solved |
