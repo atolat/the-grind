@@ -15,5 +15,7 @@ iteration. In a cycle they must meet; in a finite list fast walks off the end.
 
 **Complexity** — O(n) time, O(1) space. Meets the follow-up.
 
+**Re-solves:** 1
+
 **Revisit** — 142 (find the cycle entry) and 287 (find the duplicate number)
 reuse the same pointer arithmetic.
