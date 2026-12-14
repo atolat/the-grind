@@ -115,8 +115,12 @@ it clarifies the idea.
   (one page per topic, stable `#anchor` per problem; there are no per-pattern pages).
 - After adding or moving problems, run `python3 tools/algo_site.py` and commit its output
   (`docs/algorithms/`, the Algorithms block of `mkdocs.yml`). Don't edit those by hand.
-- Sources: LeetHub pushes raw submissions to the private `atolat/leethub-test` repo; Sensei
-  (Arpan's agent) files new ones here with notes.
+- Filing: Sensei uses Arpan's posted solution, confirms the matching acceptance via the
+  LeetCode API, and files his code with detailed notes. No LeetHub dependency.
+- A distinct accepted re-solve only increments `**Re-solves:** N` in the companion note;
+  preserve the original solution, solve date and anchor. Count from the start of this
+  workflow, not from reconstructed history. Use an exact `LeetCode-Submission: <id>` Git
+  trailer on each filing or counter commit so retries cannot count the same submission twice.
 
 ## Documentation Site
 
