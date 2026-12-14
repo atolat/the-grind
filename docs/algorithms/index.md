@@ -25,6 +25,7 @@
 | Solved | Problem | Status |
 |---|---|---|
 | 2026-12-14 | [Longest Mountain in Array](strings-arrays.md) | solved |
+| 2026-12-14 | [Container Max Water](strings-arrays.md) | solved |
 | 2026-12-10 | [Remove Duplicates Sorted Array](strings-arrays.md) | solved |
 | 2026-12-10 | [4Sum](strings-arrays.md) | solved |
 | 2026-12-09 | [Backspace String Compare](strings-arrays.md) | solved |
@@ -38,4 +39,3 @@
 | 2026-12-06 | [Group Anagrams](strings-arrays.md) | solved |
 | 2026-12-06 | [Find Peak Element](searching.md) | solved |
 | 2026-12-04 | [Min in Rotated Sorted Array](searching.md) | solved |
-| 2026-12-04 | [First and Last Position](searching.md) | solved |
